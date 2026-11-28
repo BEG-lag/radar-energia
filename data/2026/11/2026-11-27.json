@@ -4,9 +4,10 @@
   "dof": {
     "source": "https://sidof.segob.gob.mx/dof/sidof/notas/27-11-2026",
     "editions": [
-      "matutina"
+      "matutina",
+      "vespertina"
     ],
-    "notes_reviewed": 17,
+    "notes_reviewed": 45,
     "items": [
       {
         "id": "dof-5805530",
@@ -15,6 +16,21 @@
         "issuer": "SECRETARIA DE ECONOMIA",
         "title": "Acuerdo por el que se establece la Metodología para medir el grado de contenido nacional del sector eléctrico, así como su verificación, y la forma de presentación de información sobre el grado de contenido nacional en las actividades que realicen las empresas del sector eléctrico.",
         "url": "https://dof.gob.mx/nota_detalle.php?codigo=5805530&fecha=27/11/2026",
+        "subsectors": [
+          "electricidad"
+        ],
+        "agencies": [],
+        "matched": [
+          "eléctric*"
+        ]
+      },
+      {
+        "id": "dof-5805736",
+        "dof_id": 5805736,
+        "edition": "matutina",
+        "issuer": "SECRETARIA DE ECONOMIA",
+        "title": "Acuerdo por el que se establece la Metodología para medir el grado de contenido nacional del sector eléctrico, así como su verificación, y la forma de presentación de información sobre el grado de contenido nacional en las actividades que realicen las empresas del sector eléctrico.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5805736&fecha=27/11/2026",
         "subsectors": [
           "electricidad"
         ],
@@ -40,6 +56,22 @@
         ]
       },
       {
+        "id": "dof-5805737",
+        "dof_id": 5805737,
+        "edition": "matutina",
+        "issuer": "SECRETARIA DE ECONOMIA",
+        "title": "Acuerdo por el que se establece la Metodología para medir el grado de contenido nacional en la biomasa ya sea para su uso directo como biocombustibles o para la producción de biocombustibles, así como su verificación; y la forma de presentación de la información sobre el grado de contenido nacional en las actividades que realicen las personas físicas o morales que formen parte de la industria de biocombustibles.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5805737&fecha=27/11/2026",
+        "subsectors": [
+          "renovables"
+        ],
+        "agencies": [],
+        "matched": [
+          "biocombustible*",
+          "biomasa"
+        ]
+      },
+      {
         "id": "dof-5805532",
         "dof_id": 5805532,
         "edition": "matutina",
@@ -52,6 +84,111 @@
         "agencies": [],
         "matched": [
           "exploración y extracción"
+        ]
+      },
+      {
+        "id": "dof-5805738",
+        "dof_id": 5805738,
+        "edition": "matutina",
+        "issuer": "SECRETARIA DE ECONOMIA",
+        "title": "Acuerdo por el que se establece la Metodología para medir el contenido nacional en Asignaciones y Contratos para la Exploración y Extracción, así como verificar el cumplimiento del porcentaje de contenido nacional de las Asignaciones y Contratos para la Exploración y Extracción, y la presentación de información sobre el contenido nacional en las actividades que realicen las personas Asignatarias, Contratistas y Permisionarias.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5805738&fecha=27/11/2026",
+        "subsectors": [
+          "hidrocarburos"
+        ],
+        "agencies": [],
+        "matched": [
+          "exploración y extracción"
+        ]
+      },
+      {
+        "id": "dof-5805619",
+        "dof_id": 5805619,
+        "edition": "vespertina",
+        "issuer": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+        "title": "Acuerdo por el que se dan a conocer los porcentajes, los montos del estímulo fiscal y las cuotas disminuidas del impuesto especial sobre producción y servicios, así como las cantidades por litro aplicables a los combustibles que se indican, correspondientes al periodo que se especifica.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5805619&fecha=27/11/2026",
+        "subsectors": [
+          "petroliferos"
+        ],
+        "agencies": [],
+        "matched": [
+          "combustible*"
+        ]
+      },
+      {
+        "id": "dof-5805811",
+        "dof_id": 5805811,
+        "edition": "vespertina",
+        "issuer": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+        "title": "Acuerdo por el que se dan a conocer los porcentajes, los montos del estímulo fiscal y las cuotas disminuidas del impuesto especial sobre producción y servicios, así como las cantidades por litro aplicables a los combustibles que se indican, correspondientes al periodo que se especifica.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5805811&fecha=27/11/2026",
+        "subsectors": [
+          "petroliferos"
+        ],
+        "agencies": [],
+        "matched": [
+          "combustible*"
+        ]
+      },
+      {
+        "id": "dof-5805620",
+        "dof_id": 5805620,
+        "edition": "vespertina",
+        "issuer": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+        "title": "Acuerdo por el cual se dan a conocer los montos de los estímulos fiscales aplicables a la enajenación de gasolinas en la región fronteriza con los Estados Unidos de América, correspondientes al periodo que se especifica.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5805620&fecha=27/11/2026",
+        "subsectors": [
+          "petroliferos"
+        ],
+        "agencies": [],
+        "matched": [
+          "gasolina*"
+        ]
+      },
+      {
+        "id": "dof-5805812",
+        "dof_id": 5805812,
+        "edition": "vespertina",
+        "issuer": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+        "title": "Acuerdo por el cual se dan a conocer los montos de los estímulos fiscales aplicables a la enajenación de gasolinas en la región fronteriza con los Estados Unidos de América, correspondientes al periodo que se especifica.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5805812&fecha=27/11/2026",
+        "subsectors": [
+          "petroliferos"
+        ],
+        "agencies": [],
+        "matched": [
+          "gasolina*"
+        ]
+      },
+      {
+        "id": "dof-5805621",
+        "dof_id": 5805621,
+        "edition": "vespertina",
+        "issuer": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+        "title": "Acuerdo por el cual se dan a conocer los montos de los estímulos fiscales aplicables a la enajenación de gasolinas en la región fronteriza con Guatemala, correspondientes al periodo que se especifica.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5805621&fecha=27/11/2026",
+        "subsectors": [
+          "petroliferos"
+        ],
+        "agencies": [],
+        "matched": [
+          "gasolina*"
+        ]
+      },
+      {
+        "id": "dof-5805813",
+        "dof_id": 5805813,
+        "edition": "vespertina",
+        "issuer": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+        "title": "Acuerdo por el cual se dan a conocer los montos de los estímulos fiscales aplicables a la enajenación de gasolinas en la región fronteriza con Guatemala, correspondientes al periodo que se especifica.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5805813&fecha=27/11/2026",
+        "subsectors": [
+          "petroliferos"
+        ],
+        "agencies": [],
+        "matched": [
+          "gasolina*"
         ]
       }
     ]
