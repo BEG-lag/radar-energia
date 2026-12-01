@@ -115,7 +115,7 @@
       }
     ],
     "fuel": {
-      "stations": 15400,
+      "stations": 15470,
       "unit": "MXN/l",
       "source": "https://publicacionexterna.azurewebsites.net/publicaciones/prices",
       "products": {
@@ -124,23 +124,23 @@
           "mean": 23.69,
           "p10": 22.97,
           "p90": 24.49,
-          "stations": 13790,
+          "stations": 13784,
           "excluded": 2
         },
         "premium": {
           "median": 28.79,
-          "mean": 28.57,
-          "p10": 27.3,
+          "mean": 28.58,
+          "p10": 27.32,
           "p90": 29.99,
-          "stations": 12983,
+          "stations": 12979,
           "excluded": 3
         },
         "diesel": {
           "median": 27.0,
           "mean": 26.97,
-          "p10": 26.8,
-          "p90": 27.39,
-          "stations": 10616,
+          "p10": 26.79,
+          "p90": 27.4,
+          "stations": 10612,
           "excluded": 8
         }
       }
