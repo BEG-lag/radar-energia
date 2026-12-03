@@ -4,12 +4,33 @@
   "dof": {
     "source": "https://sidof.segob.gob.mx/dof/sidof/notas/02-12-2026",
     "editions": [
-      "matutina"
+      "matutina",
+      "vespertina"
     ],
-    "notes_reviewed": 25,
+    "notes_reviewed": 26,
     "items": []
   },
-  "authorities": [],
+  "authorities": [
+    {
+      "id": "gobmx-sener-articulos-sener-presenta-los-programas-de-eficiencia-energetica-2026-2030-para-fortalecer-la-soberania-energetica-de-mexico",
+      "agency": "SENER",
+      "section": "articulos",
+      "kind": "Artículo",
+      "title": "SENER PRESENTA LOS PROGRAMAS DE EFICIENCIA ENERGÉTICA 2026-2030 PARA FORTALECER LA SOBERANÍA ENERGÉTICA DE MÉXICO",
+      "url": "https://www.gob.mx/sener/es/articulos/sener-presenta-los-programas-de-eficiencia-energetica-2026-2030-para-fortalecer-la-soberania-energetica-de-mexico",
+      "published": "2026-12-02T15:41:00-06:00",
+      "subsectors": [
+        "general"
+      ],
+      "agencies": [
+        "SENER"
+      ],
+      "matched": [
+        "energétic*",
+        "SENER"
+      ]
+    }
+  ],
   "markets": {
     "fix": {
       "value": 19.6533,
@@ -79,31 +100,31 @@
       }
     ],
     "fuel": {
-      "stations": 15594,
+      "stations": 15741,
       "unit": "MXN/l",
       "source": "https://publicacionexterna.azurewebsites.net/publicaciones/prices",
       "products": {
         "regular": {
           "median": 23.99,
           "mean": 23.69,
-          "p10": 22.97,
-          "p90": 24.46,
-          "stations": 13784,
+          "p10": 22.98,
+          "p90": 24.45,
+          "stations": 13782,
           "excluded": 2
         },
         "premium": {
           "median": 28.79,
           "mean": 28.58,
-          "p10": 27.32,
+          "p10": 27.35,
           "p90": 29.99,
           "stations": 12981,
           "excluded": 3
         },
         "diesel": {
           "median": 27.0,
-          "mean": 26.97,
-          "p10": 26.79,
-          "p90": 27.4,
+          "mean": 26.98,
+          "p10": 26.85,
+          "p90": 27.39,
           "stations": 10613,
           "excluded": 8
         }
