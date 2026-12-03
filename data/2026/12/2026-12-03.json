@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "dof": {
+    "source": "https://sidof.segob.gob.mx/dof/sidof/notas/03-12-2026",
+    "editions": [
+      "matutina"
+    ],
+    "notes_reviewed": 24,
+    "items": [
+      {
+        "id": "dof-5806454",
+        "dof_id": 5806454,
+        "edition": "matutina",
+        "issuer": "SECRETARIA DE ENERGIA",
+        "title": "Aviso mediante el cual se da a conocer el Código de Conducta de la Secretaría de Energía.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5806454&fecha=03/12/2026",
+        "subsectors": [
+          "general"
+        ],
+        "agencies": [
+          "SENER"
+        ],
+        "matched": [
+          "energía",
+          "Secretaría de Energía"
+        ]
+      }
+    ]
+  },
+  "authorities": [],
+  "markets": {
+    "fix": {
+      "value": 19.6127,
+      "unit": "MXN/USD",
+      "source": "https://sidof.segob.gob.mx/dof/sidof/indicadores/03-12-2026"
+    },
+    "zonal_prices": [
+      {
+        "system": "SIN",
+        "zone": "MONTERREY",
+        "name": "Monterrey",
+        "avg": 657.76,
+        "min": 192.13,
+        "max": 1772.87,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/MONTERREY/2026/12/03/2026/12/03/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "GUADALAJARA",
+        "name": "Guadalajara",
+        "avg": 1056.1,
+        "min": 433.38,
+        "max": 2340.9,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/GUADALAJARA/2026/12/03/2026/12/03/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "PUEBLA",
+        "name": "Puebla",
+        "avg": 2681.22,
+        "min": 460.98,
+        "max": 5334.91,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/PUEBLA/2026/12/03/2026/12/03/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "MERIDA",
+        "name": "Mérida",
+        "avg": 2625.16,
+        "min": 501.58,
+        "max": 5177.82,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/MERIDA/2026/12/03/2026/12/03/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "HERMOSILLO",
+        "name": "Hermosillo",
+        "avg": 411.14,
+        "min": 146.37,
+        "max": 1380.43,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/HERMOSILLO/2026/12/03/2026/12/03/JSON"
+      },
+      {
+        "system": "BCA",
+        "zone": "MEXICALI",
+        "name": "Mexicali",
+        "avg": 437.76,
+        "min": 75.13,
+        "max": 606.7,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/BCA/MDA/MEXICALI/2026/12/03/2026/12/03/JSON"
+      }
+    ],
+    "fuel": {
+      "stations": 15741,
+      "unit": "MXN/l",
+      "source": "https://publicacionexterna.azurewebsites.net/publicaciones/prices",
+      "products": {
+        "regular": {
+          "median": 23.99,
+          "mean": 23.69,
+          "p10": 22.98,
+          "p90": 24.45,
+          "stations": 13782,
+          "excluded": 2
+        },
+        "premium": {
+          "median": 28.79,
+          "mean": 28.58,
+          "p10": 27.35,
+          "p90": 29.99,
+          "stations": 12981,
+          "excluded": 3
+        },
+        "diesel": {
+          "median": 27.0,
+          "mean": 26.98,
+          "p10": 26.85,
+          "p90": 27.39,
+          "stations": 10613,
+          "excluded": 8
+        }
+      }
+    },
+    "gas_lp": {
+      "title": "PRECIOS MÁXIMOS VIGENTES DEL 29 DE NOVIEMBRE AL 05 DE DICIEMBRE DE 2026",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1118515/PRECIOS_MAXIMOS_VIGENTES_DEL_29_DE_NOVIEMBRE_AL_5_DE_DICIEMBRE_DE_2026.pdf",
+      "page": "https://www.gob.mx/cne/documentos/precios-maximos-aplicables-de-gas-lp-399897",
+      "valid_from": "2026-11-29",
+      "valid_to": "2026-12-05"
+    }
+  }
+}

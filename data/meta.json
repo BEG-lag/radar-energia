@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "first_date": "2026-08-20",
-  "last_date": "2026-12-02",
-  "days": 105,
-  "items": 145,
-  "dof_items": 100,
+  "last_date": "2026-12-03",
+  "days": 106,
+  "items": 146,
+  "dof_items": 101,
   "authority_items": 45
 }
