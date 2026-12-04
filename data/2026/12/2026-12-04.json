@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "dof": {
+    "source": "https://sidof.segob.gob.mx/dof/sidof/notas/04-12-2026",
+    "editions": [
+      "matutina"
+    ],
+    "notes_reviewed": 26,
+    "items": []
+  },
+  "authorities": [
+    {
+      "id": "gobmx-asea-prensa-la-asea-fortalece-la-prevencion-y-respuesta-ante-derrames-de-hidrocarburos-con-el-aban-de-campeche",
+      "agency": "ASEA",
+      "section": "prensa",
+      "kind": "Comunicado",
+      "title": "La ASEA fortalece la prevención y respuesta ante derrames de hidrocarburos con el ABAN de Campeche",
+      "url": "https://www.gob.mx/asea/prensa/la-asea-fortalece-la-prevencion-y-respuesta-ante-derrames-de-hidrocarburos-con-el-aban-de-campeche",
+      "published": "2026-12-04T13:39:00-06:00",
+      "subsectors": [
+        "hidrocarburos"
+      ],
+      "agencies": [
+        "ASEA"
+      ],
+      "matched": [
+        "hidrocarburo*",
+        "ASEA"
+      ]
+    }
+  ],
+  "markets": {
+    "fix": {
+      "value": 19.6772,
+      "unit": "MXN/USD",
+      "source": "https://sidof.segob.gob.mx/dof/sidof/indicadores/04-12-2026"
+    },
+    "zonal_prices": [
+      {
+        "system": "SIN",
+        "zone": "MONTERREY",
+        "name": "Monterrey",
+        "avg": 619.19,
+        "min": 390.67,
+        "max": 1138.75,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/MONTERREY/2026/12/04/2026/12/04/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "GUADALAJARA",
+        "name": "Guadalajara",
+        "avg": 2028.97,
+        "min": 819.69,
+        "max": 4500.5,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/GUADALAJARA/2026/12/04/2026/12/04/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "PUEBLA",
+        "name": "Puebla",
+        "avg": 3391.63,
+        "min": 1546.94,
+        "max": 6420.18,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/PUEBLA/2026/12/04/2026/12/04/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "MERIDA",
+        "name": "Mérida",
+        "avg": 3521.1,
+        "min": 1572.8,
+        "max": 6384.72,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/MERIDA/2026/12/04/2026/12/04/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "HERMOSILLO",
+        "name": "Hermosillo",
+        "avg": 212.0,
+        "min": 13.31,
+        "max": 419.89,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/HERMOSILLO/2026/12/04/2026/12/04/JSON"
+      },
+      {
+        "system": "BCA",
+        "zone": "MEXICALI",
+        "name": "Mexicali",
+        "avg": 413.13,
+        "min": 63.48,
+        "max": 494.2,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/BCA/MDA/MEXICALI/2026/12/04/2026/12/04/JSON"
+      }
+    ],
+    "fuel": {
+      "stations": 15834,
+      "unit": "MXN/l",
+      "source": "https://publicacionexterna.azurewebsites.net/publicaciones/prices",
+      "products": {
+        "regular": {
+          "median": 23.99,
+          "mean": 23.69,
+          "p10": 22.97,
+          "p90": 24.39,
+          "stations": 13782,
+          "excluded": 2
+        },
+        "premium": {
+          "median": 28.79,
+          "mean": 28.58,
+          "p10": 27.35,
+          "p90": 29.99,
+          "stations": 12980,
+          "excluded": 3
+        },
+        "diesel": {
+          "median": 27.0,
+          "mean": 26.98,
+          "p10": 26.85,
+          "p90": 27.3,
+          "stations": 10609,
+          "excluded": 8
+        }
+      }
+    },
+    "gas_lp": {
+      "title": "PRECIOS MÁXIMOS VIGENTES DEL 29 DE NOVIEMBRE AL 05 DE DICIEMBRE DE 2026",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1118515/PRECIOS_MAXIMOS_VIGENTES_DEL_29_DE_NOVIEMBRE_AL_5_DE_DICIEMBRE_DE_2026.pdf",
+      "page": "https://www.gob.mx/cne/documentos/precios-maximos-aplicables-de-gas-lp-399897",
+      "valid_from": "2026-11-29",
+      "valid_to": "2026-12-05"
+    }
+  }
+}
