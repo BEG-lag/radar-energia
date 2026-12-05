@@ -98,11 +98,11 @@
       }
     },
     "gas_lp": {
-      "title": "PRECIOS MÁXIMOS VIGENTES DEL 29 DE NOVIEMBRE AL 05 DE DICIEMBRE DE 2026",
-      "url": "https://www.gob.mx/cms/uploads/attachment/file/1118515/PRECIOS_MAXIMOS_VIGENTES_DEL_29_DE_NOVIEMBRE_AL_5_DE_DICIEMBRE_DE_2026.pdf",
+      "title": "PRECIOS MÁXIMOS VIGENTES DEL 06 AL 12 DE DICIEMBRE DE 2026",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1119656/PRECIOS_MAXIMOS_VIGENTES_DEL_6_AL_12_DE_DICIEMBRE_DE_2026.pdf",
       "page": "https://www.gob.mx/cne/documentos/precios-maximos-aplicables-de-gas-lp-399897",
-      "valid_from": "2026-11-29",
-      "valid_to": "2026-12-05"
+      "valid_from": "2026-12-06",
+      "valid_to": "2026-12-12"
     }
   }
 }
