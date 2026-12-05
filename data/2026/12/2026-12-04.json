@@ -4,12 +4,95 @@
   "dof": {
     "source": "https://sidof.segob.gob.mx/dof/sidof/notas/04-12-2026",
     "editions": [
-      "matutina"
+      "matutina",
+      "vespertina"
     ],
-    "notes_reviewed": 26,
-    "items": []
+    "notes_reviewed": 29,
+    "items": [
+      {
+        "id": "dof-5806737",
+        "dof_id": 5806737,
+        "edition": "vespertina",
+        "issuer": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+        "title": "Acuerdo por el que se dan a conocer los porcentajes, los montos del estímulo fiscal y las cuotas disminuidas del impuesto especial sobre producción y servicios, así como las cantidades por litro aplicables a los combustibles que se indican, correspondientes al periodo que se especifica.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5806737&fecha=04/12/2026",
+        "subsectors": [
+          "petroliferos"
+        ],
+        "agencies": [],
+        "matched": [
+          "combustible*"
+        ]
+      },
+      {
+        "id": "dof-5806738",
+        "dof_id": 5806738,
+        "edition": "vespertina",
+        "issuer": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+        "title": "Acuerdo por el cual se dan a conocer los montos de los estímulos fiscales aplicables a la enajenación de gasolinas en la región fronteriza con los Estados Unidos de América, correspondientes al periodo que se especifica.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5806738&fecha=04/12/2026",
+        "subsectors": [
+          "petroliferos"
+        ],
+        "agencies": [],
+        "matched": [
+          "gasolina*"
+        ]
+      },
+      {
+        "id": "dof-5806739",
+        "dof_id": 5806739,
+        "edition": "vespertina",
+        "issuer": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+        "title": "Acuerdo por el cual se dan a conocer los montos de los estímulos fiscales aplicables a la enajenación de gasolinas en la región fronteriza con Guatemala, correspondientes al periodo que se especifica.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5806739&fecha=04/12/2026",
+        "subsectors": [
+          "petroliferos"
+        ],
+        "agencies": [],
+        "matched": [
+          "gasolina*"
+        ]
+      }
+    ]
   },
   "authorities": [
+    {
+      "id": "gobmx-cne-documentos-acuerdos-de-la-cne-publicados-en-el-dof",
+      "agency": "CNE",
+      "section": "documentos",
+      "kind": "Documento",
+      "title": "Acuerdos de la CNE publicados en el DOF",
+      "url": "https://www.gob.mx/cne/documentos/acuerdos-de-la-cne-publicados-en-el-dof",
+      "published": "2026-12-04T19:58:00-06:00",
+      "subsectors": [
+        "general"
+      ],
+      "agencies": [
+        "CNE"
+      ],
+      "matched": [
+        "CNE"
+      ]
+    },
+    {
+      "id": "gobmx-cne-documentos-convocatoria-del-mecanismo-de-asignacion-de-capacidad-para-gasoducto-centauro-del-norte-s-a-de-c-v-centauro-i",
+      "agency": "CNE",
+      "section": "documentos",
+      "kind": "Documento",
+      "title": "Convocatoria del Mecanismo de Asignación de Capacidad para Gasoducto Centauro del Norte, S. A. de C. V., (Centauro I).",
+      "url": "https://www.gob.mx/cne/documentos/convocatoria-del-mecanismo-de-asignacion-de-capacidad-para-gasoducto-centauro-del-norte-s-a-de-c-v-centauro-i",
+      "published": "2026-12-04T16:30:00-06:00",
+      "subsectors": [
+        "gas-natural"
+      ],
+      "agencies": [
+        "CNE"
+      ],
+      "matched": [
+        "gasoducto*"
+      ]
+    },
     {
       "id": "gobmx-asea-prensa-la-asea-fortalece-la-prevencion-y-respuesta-ante-derrames-de-hidrocarburos-con-el-aban-de-campeche",
       "agency": "ASEA",
