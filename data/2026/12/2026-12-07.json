@@ -4,12 +4,33 @@
   "dof": {
     "source": "https://sidof.segob.gob.mx/dof/sidof/notas/07-12-2026",
     "editions": [
-      "matutina"
+      "matutina",
+      "vespertina"
     ],
-    "notes_reviewed": 38,
+    "notes_reviewed": 40,
     "items": []
   },
-  "authorities": [],
+  "authorities": [
+    {
+      "id": "gobmx-cne-articulos-conoce-todos-los-acuerdos-emitidos-por-la-comision-nacional-de-energia-y-publicados-en-el-diario-oficial-de-la-federacion-dof",
+      "agency": "CNE",
+      "section": "articulos",
+      "kind": "Artículo",
+      "title": "Conoce todos los acuerdos emitidos por la Comisión Nacional de Energía y publicados en el Diario Oficial de la Federación (DOF).",
+      "url": "https://www.gob.mx/cne/es/articulos/conoce-todos-los-acuerdos-emitidos-por-la-comision-nacional-de-energia-y-publicados-en-el-diario-oficial-de-la-federacion-dof",
+      "published": "2026-12-07T14:11:00-06:00",
+      "subsectors": [
+        "general"
+      ],
+      "agencies": [
+        "CNE"
+      ],
+      "matched": [
+        "energía",
+        "Comisión Nacional de Energía"
+      ]
+    }
+  ],
   "markets": {
     "fix": {
       "value": 19.7427,
@@ -79,7 +100,7 @@
       }
     ],
     "fuel": {
-      "stations": 15472,
+      "stations": 15657,
       "unit": "MXN/l",
       "source": "https://publicacionexterna.azurewebsites.net/publicaciones/prices",
       "products": {
@@ -87,16 +108,16 @@
           "median": 23.99,
           "mean": 23.69,
           "p10": 22.97,
-          "p90": 24.49,
+          "p90": 24.48,
           "stations": 13779,
           "excluded": 2
         },
         "premium": {
           "median": 28.79,
           "mean": 28.58,
-          "p10": 27.35,
+          "p10": 27.37,
           "p90": 29.99,
-          "stations": 12980,
+          "stations": 12979,
           "excluded": 3
         },
         "diesel": {
