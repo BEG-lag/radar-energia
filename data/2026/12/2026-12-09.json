@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "dof": {
+    "source": "https://sidof.segob.gob.mx/dof/sidof/notas/09-12-2026",
+    "editions": [
+      "matutina"
+    ],
+    "notes_reviewed": 28,
+    "items": [
+      {
+        "id": "dof-5807128",
+        "dof_id": 5807128,
+        "edition": "matutina",
+        "issuer": "SECRETARIA DE ECONOMIA",
+        "title": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-264-SE-2026, Recipientes para contener Gas L.P., tipo no desmontables-Especificaciones y métodos de prueba (cancela al PROY-NOM-211-SCFI/ASEA-2017 y cancelará a la NOM-009-SESH- 2011).",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5807128&fecha=09/12/2026",
+        "subsectors": [
+          "petroliferos"
+        ],
+        "agencies": [
+          "ASEA"
+        ],
+        "matched": [
+          "gas L.P.",
+          "ASEA"
+        ]
+      },
+      {
+        "id": "dof-5807131",
+        "dof_id": 5807131,
+        "edition": "matutina",
+        "issuer": "SECRETARIA DE ECONOMIA",
+        "title": "Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-267-SE-2026, Industria del gas-Reguladores de baja presión para Gas L.P.-Especificaciones y métodos de prueba (cancelará a la NOM-015-SESH-2013).",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5807131&fecha=09/12/2026",
+        "subsectors": [
+          "petroliferos"
+        ],
+        "agencies": [],
+        "matched": [
+          "gas L.P."
+        ]
+      }
+    ]
+  },
+  "authorities": [],
+  "markets": {
+    "fix": {
+      "value": 19.9158,
+      "unit": "MXN/USD",
+      "source": "https://sidof.segob.gob.mx/dof/sidof/indicadores/09-12-2026"
+    },
+    "zonal_prices": [
+      {
+        "system": "SIN",
+        "zone": "MONTERREY",
+        "name": "Monterrey",
+        "avg": 904.49,
+        "min": 401.42,
+        "max": 2451.04,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/MONTERREY/2026/12/09/2026/12/09/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "GUADALAJARA",
+        "name": "Guadalajara",
+        "avg": 1382.79,
+        "min": 505.87,
+        "max": 4878.83,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/GUADALAJARA/2026/12/09/2026/12/09/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "PUEBLA",
+        "name": "Puebla",
+        "avg": 1395.14,
+        "min": 524.56,
+        "max": 4726.89,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/PUEBLA/2026/12/09/2026/12/09/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "MERIDA",
+        "name": "Mérida",
+        "avg": 1515.83,
+        "min": 572.09,
+        "max": 4949.66,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/MERIDA/2026/12/09/2026/12/09/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "HERMOSILLO",
+        "name": "Hermosillo",
+        "avg": 402.33,
+        "min": 226.86,
+        "max": 798.6,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/HERMOSILLO/2026/12/09/2026/12/09/JSON"
+      },
+      {
+        "system": "BCA",
+        "zone": "MEXICALI",
+        "name": "Mexicali",
+        "avg": 560.84,
+        "min": 440.34,
+        "max": 964.77,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/BCA/MDA/MEXICALI/2026/12/09/2026/12/09/JSON"
+      }
+    ],
+    "fuel": {
+      "stations": 15868,
+      "unit": "MXN/l",
+      "source": "https://publicacionexterna.azurewebsites.net/publicaciones/prices",
+      "products": {
+        "regular": {
+          "median": 23.99,
+          "mean": 23.69,
+          "p10": 22.97,
+          "p90": 24.45,
+          "stations": 13780,
+          "excluded": 2
+        },
+        "premium": {
+          "median": 28.79,
+          "mean": 28.59,
+          "p10": 27.39,
+          "p90": 29.99,
+          "stations": 12982,
+          "excluded": 3
+        },
+        "diesel": {
+          "median": 27.0,
+          "mean": 26.97,
+          "p10": 26.79,
+          "p90": 27.39,
+          "stations": 10603,
+          "excluded": 8
+        }
+      }
+    },
+    "gas_lp": {
+      "title": "PRECIOS MÁXIMOS VIGENTES DEL 06 AL 12 DE DICIEMBRE DE 2026",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1119656/PRECIOS_MAXIMOS_VIGENTES_DEL_6_AL_12_DE_DICIEMBRE_DE_2026.pdf",
+      "page": "https://www.gob.mx/cne/documentos/precios-maximos-aplicables-de-gas-lp-399897",
+      "valid_from": "2026-12-06",
+      "valid_to": "2026-12-12"
+    }
+  }
+}
