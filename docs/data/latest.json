@@ -96,10 +96,10 @@
     },
     "premium": {
       "date": "2026-12-09",
-      "value": 28.79,
+      "value": 28.8,
       "previous_date": "2026-12-08",
       "previous": 28.79,
-      "delta": 0.0
+      "delta": 0.01
     },
     "diesel": {
       "date": "2026-12-09",
