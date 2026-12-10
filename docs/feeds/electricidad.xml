@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://beg-lag.github.io/radar-energia/feeds/electricidad.xml"/>
   <link rel="alternate" type="text/html" href="https://beg-lag.github.io/radar-energia/"/>
   <id>https://beg-lag.github.io/radar-energia/feeds/electricidad.xml</id>
-  <updated>2026-12-03T18:42:00-06:00</updated>
+  <updated>2026-12-10T07:00:00-06:00</updated>
   <author><name>Benjamín Esponda García · PIVOTEK</name><uri>https://pivotek.mx</uri></author>
   <generator uri="https://github.com/BEG-lag/radar-energia">radar-energia</generator>
   <rights>Información pública recopilada automáticamente. No constituye asesoría legal. Solo el DOF y las autoridades emisoras son fuente oficial.</rights>
+  <entry>
+    <title>Acuerdo por el que se establecen los días inhábiles para la tramitación de los recursos de reconsideración ante la Instancia Colegiada a que hace referencia el artículo 86, fracción I, de la Ley de la Empresa Pública del Estado, Comisión Federal de Electricidad.</title>
+    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5807248&amp;fecha=10/12/2026"/>
+    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5807248</id>
+    <updated>2026-12-10T07:00:00-06:00</updated>
+    <category term="electricidad" label="Electricidad"/>
+    <category term="CFE" label="Comisión Federal de Electricidad"/>
+    <summary>DOF, edición matutina. COMISION FEDERAL DE ELECTRICIDAD. Electricidad. CFE.</summary>
+  </entry>
   <entry>
     <title>Programas de Ampliación y Modernización de la RNT y de los elementos de las RGD que correspondan al Mercado Eléctrico Mayorista 2026-2040</title>
     <link rel="alternate" href="https://www.gob.mx/sener/documentos/programas-de-ampliacion-y-modernizacion-de-la-rnt-y-de-los-elementos-de-las-rgd-que-correspondan-al-mercado-electrico-mayorista-2026-2040"/>
