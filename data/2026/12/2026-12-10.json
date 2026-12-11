@@ -4,9 +4,10 @@
   "dof": {
     "source": "https://sidof.segob.gob.mx/dof/sidof/notas/10-12-2026",
     "editions": [
-      "matutina"
+      "matutina",
+      "vespertina"
     ],
-    "notes_reviewed": 30,
+    "notes_reviewed": 32,
     "items": [
       {
         "id": "dof-5807248",
