@@ -1,9 +1,60 @@
 {
   "schema_version": 1,
   "date": "2026-12-11",
-  "dof": null,
-  "authorities": [],
+  "dof": {
+    "source": "https://sidof.segob.gob.mx/dof/sidof/notas/11-12-2026",
+    "editions": [
+      "matutina"
+    ],
+    "notes_reviewed": 26,
+    "items": [
+      {
+        "id": "dof-5807408",
+        "dof_id": 5807408,
+        "edition": "matutina",
+        "issuer": "SECRETARIA DE ENERGIA",
+        "title": "Acuerdo por el que se dan a conocer los días del mes de diciembre de 2026 y del ejercicio 2027 que se consideran inhábiles para el Instituto Nacional de Electricidad y Energías Limpias.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5807408&fecha=11/12/2026",
+        "subsectors": [
+          "electricidad",
+          "renovables"
+        ],
+        "agencies": [
+          "SENER"
+        ],
+        "matched": [
+          "eléctric*",
+          "electricidad",
+          "energías limpias",
+          "energías"
+        ]
+      }
+    ]
+  },
+  "authorities": [
+    {
+      "id": "gobmx-asea-prensa-sector-ambiental-destaca-avance-historico-con-la-aprobacion-de-la-nueva-ley-general-de-proteccion-ecologica-y-justicia-ambiental-443048",
+      "agency": "ASEA",
+      "section": "prensa",
+      "kind": "Comunicado",
+      "title": "Sector ambiental destaca avance histórico con la aprobación de la nueva Ley General de Protección Ecológica y Justicia Ambiental",
+      "url": "https://www.gob.mx/asea/prensa/sector-ambiental-destaca-avance-historico-con-la-aprobacion-de-la-nueva-ley-general-de-proteccion-ecologica-y-justicia-ambiental-443048",
+      "published": "2026-12-11T11:08:00-06:00",
+      "subsectors": [
+        "general"
+      ],
+      "agencies": [
+        "ASEA"
+      ],
+      "matched": []
+    }
+  ],
   "markets": {
+    "fix": {
+      "value": 19.8703,
+      "unit": "MXN/USD",
+      "source": "https://sidof.segob.gob.mx/dof/sidof/indicadores/11-12-2026"
+    },
     "zonal_prices": [
       {
         "system": "SIN",

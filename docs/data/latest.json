@@ -1,40 +1,46 @@
 {
   "version": "1.0.0",
   "date": "2026-12-11",
-  "dof": null,
-  "items_total": 160,
+  "dof": {
+    "editions": [
+      "matutina"
+    ],
+    "notes_reviewed": 26,
+    "energy_items": 1
+  },
+  "items_total": 162,
   "week": {
     "start": "2026-12-07",
     "end": "2026-12-13",
     "by_subsector": {
-      "electricidad": 1,
+      "electricidad": 2,
       "hidrocarburos": 0,
       "gas-natural": 1,
       "petroliferos": 4,
-      "renovables": 0,
+      "renovables": 1,
       "mineria": 0,
-      "general": 1
+      "general": 2
     }
   },
   "month": {
     "start": "2026-12-01",
     "end": "2026-12-31",
     "by_subsector": {
-      "electricidad": 3,
+      "electricidad": 4,
       "hidrocarburos": 1,
       "gas-natural": 2,
       "petroliferos": 7,
-      "renovables": 0,
+      "renovables": 1,
       "mineria": 0,
-      "general": 5
+      "general": 6
     }
   },
   "fix": {
-    "date": "2026-12-10",
-    "value": 19.759,
-    "previous_date": "2026-12-09",
-    "previous": 19.9158,
-    "delta": -0.1568
+    "date": "2026-12-11",
+    "value": 19.8703,
+    "previous_date": "2026-12-10",
+    "previous": 19.759,
+    "delta": 0.1113
   },
   "zonal_prices": {
     "SIN:MONTERREY": {
