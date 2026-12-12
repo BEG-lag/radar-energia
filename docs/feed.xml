@@ -19,6 +19,30 @@
     <summary>ASEA en gob.mx. Comunicado. Energía (general). ASEA.</summary>
   </entry>
   <entry>
+    <title>Acuerdo por el cual se dan a conocer los montos de los estímulos fiscales aplicables a la enajenación de gasolinas en la región fronteriza con Guatemala, correspondientes al periodo que se especifica.</title>
+    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5807499&amp;fecha=11/12/2026"/>
+    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5807499</id>
+    <updated>2026-12-11T07:00:00-06:00</updated>
+    <category term="petroliferos" label="Petrolíferos"/>
+    <summary>DOF, edición vespertina. SECRETARIA DE HACIENDA Y CREDITO PUBLICO. Petrolíferos.</summary>
+  </entry>
+  <entry>
+    <title>Acuerdo por el cual se dan a conocer los montos de los estímulos fiscales aplicables a la enajenación de gasolinas en la región fronteriza con los Estados Unidos de América, correspondientes al periodo que se especifica.</title>
+    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5807498&amp;fecha=11/12/2026"/>
+    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5807498</id>
+    <updated>2026-12-11T07:00:00-06:00</updated>
+    <category term="petroliferos" label="Petrolíferos"/>
+    <summary>DOF, edición vespertina. SECRETARIA DE HACIENDA Y CREDITO PUBLICO. Petrolíferos.</summary>
+  </entry>
+  <entry>
+    <title>Acuerdo por el que se dan a conocer los porcentajes, los montos del estímulo fiscal y las cuotas disminuidas del impuesto especial sobre producción y servicios, así como las cantidades por litro aplicables a los combustibles que se indican, correspondientes al periodo que se especifica.</title>
+    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5807497&amp;fecha=11/12/2026"/>
+    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5807497</id>
+    <updated>2026-12-11T07:00:00-06:00</updated>
+    <category term="petroliferos" label="Petrolíferos"/>
+    <summary>DOF, edición vespertina. SECRETARIA DE HACIENDA Y CREDITO PUBLICO. Petrolíferos.</summary>
+  </entry>
+  <entry>
     <title>Acuerdo por el que se dan a conocer los días del mes de diciembre de 2026 y del ejercicio 2027 que se consideran inhábiles para el Instituto Nacional de Electricidad y Energías Limpias.</title>
     <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5807408&amp;fecha=11/12/2026"/>
     <id>tag:beg-lag.github.io,2026:radar-energia/dof-5807408</id>
@@ -847,33 +871,5 @@
     <updated>2026-10-02T07:00:00-06:00</updated>
     <category term="petroliferos" label="Petrolíferos"/>
     <summary>DOF, edición vespertina. SECRETARIA DE HACIENDA Y CREDITO PUBLICO. Petrolíferos.</summary>
-  </entry>
-  <entry>
-    <title>Norma Oficial Mexicana de Emergencia NOM-EM-008-ASEA- 2026, Transporte de Gas Licuado de Petróleo por medio de Auto-tanque y Semirremolque.</title>
-    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5800169&amp;fecha=02/10/2026"/>
-    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5800169</id>
-    <updated>2026-10-02T07:00:00-06:00</updated>
-    <category term="petroliferos" label="Petrolíferos"/>
-    <category term="ASEA" label="Agencia de Seguridad, Energía y Ambiente"/>
-    <summary>DOF, edición matutina. SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES. Petrolíferos. ASEA.</summary>
-  </entry>
-  <entry>
-    <title>Lista Actualizada de Inspectores Federales</title>
-    <link rel="alternate" href="https://www.gob.mx/asea/documentos/lista-actualizada-de-inspectores-federales"/>
-    <id>tag:beg-lag.github.io,2026:radar-energia/gobmx-asea-documentos-lista-actualizada-de-inspectores-federales</id>
-    <updated>2026-10-01T19:31:00-06:00</updated>
-    <category term="general" label="Energía (general)"/>
-    <category term="ASEA" label="Agencia de Seguridad, Energía y Ambiente"/>
-    <summary>ASEA en gob.mx. Documento. Energía (general). ASEA.</summary>
-  </entry>
-  <entry>
-    <title>CFE AFIANZA LA RELACIÓN CON EL MERCADO CON SU PRIMER ENCUENTRO CON INVERSIONISTAS</title>
-    <link rel="alternate" href="https://www.gob.mx/sener/es/articulos/cfe-afianza-la-relacion-con-el-mercado-con-su-primer-encuentro-con-inversionistas"/>
-    <id>tag:beg-lag.github.io,2026:radar-energia/gobmx-sener-articulos-cfe-afianza-la-relacion-con-el-mercado-con-su-primer-encuentro-con-inversionistas</id>
-    <updated>2026-10-01T10:42:00-06:00</updated>
-    <category term="electricidad" label="Electricidad"/>
-    <category term="SENER" label="Secretaría de Energía"/>
-    <category term="CFE" label="Comisión Federal de Electricidad"/>
-    <summary>SENER en gob.mx. Artículo. Electricidad. SENER · CFE.</summary>
   </entry>
 </feed>
