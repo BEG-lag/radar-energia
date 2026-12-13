@@ -67,7 +67,7 @@
       }
     ],
     "fuel": {
-      "stations": 15366,
+      "stations": 15535,
       "unit": "MXN/l",
       "source": "https://publicacionexterna.azurewebsites.net/publicaciones/prices",
       "products": {
@@ -75,8 +75,8 @@
           "median": 23.99,
           "mean": 23.69,
           "p10": 22.97,
-          "p90": 24.39,
-          "stations": 13782,
+          "p90": 24.49,
+          "stations": 13781,
           "excluded": 4
         },
         "premium": {
@@ -84,25 +84,25 @@
           "mean": 28.59,
           "p10": 27.39,
           "p90": 29.99,
-          "stations": 12986,
+          "stations": 12984,
           "excluded": 4
         },
         "diesel": {
           "median": 27.0,
-          "mean": 26.97,
+          "mean": 26.98,
           "p10": 26.84,
-          "p90": 27.29,
-          "stations": 10608,
+          "p90": 27.39,
+          "stations": 10605,
           "excluded": 10
         }
       }
     },
     "gas_lp": {
-      "title": "PRECIOS MÁXIMOS VIGENTES DEL 06 AL 12 DE DICIEMBRE DE 2026",
-      "url": "https://www.gob.mx/cms/uploads/attachment/file/1119656/PRECIOS_MAXIMOS_VIGENTES_DEL_6_AL_12_DE_DICIEMBRE_DE_2026.pdf",
+      "title": "PRECIOS MÁXIMOS VIGENTES DEL 13 AL 19 DE DICIEMBRE DE 2026",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1120719/PRECIOS_MAXIMOS_VIGENTES_DEL_13_AL_19_DE_DICIEMBRE_DE_2026.pdf",
       "page": "https://www.gob.mx/cne/documentos/precios-maximos-aplicables-de-gas-lp-399897",
-      "valid_from": "2026-12-06",
-      "valid_to": "2026-12-12"
+      "valid_from": "2026-12-13",
+      "valid_to": "2026-12-19"
     }
   }
 }
