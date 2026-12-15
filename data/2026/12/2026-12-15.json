@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-15",
+  "dof": {
+    "source": "https://sidof.segob.gob.mx/dof/sidof/notas/15-12-2026",
+    "editions": [
+      "matutina"
+    ],
+    "notes_reviewed": 32,
+    "items": [
+      {
+        "id": "dof-5807611",
+        "dof_id": 5807611,
+        "edition": "matutina",
+        "issuer": "SECRETARIA DE ENERGIA",
+        "title": "Acuerdo por el que se fusionan diversos trámites en materia de permisos previos de importación y exportación de hidrocarburos, petrolíferos y petroquímicos y se da a conocer el formato de solicitud de permiso previo de importación o exportación de hidrocarburos, petrolíferos y petroquímicos.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5807611&fecha=15/12/2026",
+        "subsectors": [
+          "hidrocarburos",
+          "petroliferos"
+        ],
+        "agencies": [
+          "SENER"
+        ],
+        "matched": [
+          "hidrocarburo*",
+          "petrolífero*",
+          "petroquímic*"
+        ]
+      },
+      {
+        "id": "dof-5807612",
+        "dof_id": 5807612,
+        "edition": "matutina",
+        "issuer": "SECRETARIA DE ENERGIA",
+        "title": "Acuerdo por el que se implementan diversas acciones de simplificación para trámites en materia de reconocimiento y exploración superficial, y de la exploración y extracción de hidrocarburos que se realizan ante la Subsecretaría de Hidrocarburos de la Secretaría de Energía.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5807612&fecha=15/12/2026",
+        "subsectors": [
+          "hidrocarburos"
+        ],
+        "agencies": [
+          "SENER"
+        ],
+        "matched": [
+          "hidrocarburo*",
+          "exploración y extracción",
+          "energía",
+          "Secretaría de Energía"
+        ]
+      }
+    ]
+  },
+  "authorities": [],
+  "markets": {
+    "fix": {
+      "value": 19.8735,
+      "unit": "MXN/USD",
+      "source": "https://sidof.segob.gob.mx/dof/sidof/indicadores/15-12-2026"
+    },
+    "zonal_prices": [
+      {
+        "system": "SIN",
+        "zone": "MONTERREY",
+        "name": "Monterrey",
+        "avg": 732.52,
+        "min": 460.12,
+        "max": 1627.75,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/MONTERREY/2026/12/15/2026/12/15/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "GUADALAJARA",
+        "name": "Guadalajara",
+        "avg": 1062.37,
+        "min": 515.11,
+        "max": 2345.81,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/GUADALAJARA/2026/12/15/2026/12/15/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "PUEBLA",
+        "name": "Puebla",
+        "avg": 1141.02,
+        "min": 531.77,
+        "max": 2321.24,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/PUEBLA/2026/12/15/2026/12/15/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "MERIDA",
+        "name": "Mérida",
+        "avg": 1185.96,
+        "min": 577.63,
+        "max": 2363.2,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/MERIDA/2026/12/15/2026/12/15/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "HERMOSILLO",
+        "name": "Hermosillo",
+        "avg": 441.97,
+        "min": 154.91,
+        "max": 1163.17,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/HERMOSILLO/2026/12/15/2026/12/15/JSON"
+      },
+      {
+        "system": "BCA",
+        "zone": "MEXICALI",
+        "name": "Mexicali",
+        "avg": 496.72,
+        "min": 420.59,
+        "max": 690.99,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/BCA/MDA/MEXICALI/2026/12/15/2026/12/15/JSON"
+      }
+    ],
+    "fuel": {
+      "stations": 15788,
+      "unit": "MXN/l",
+      "source": "https://publicacionexterna.azurewebsites.net/publicaciones/prices",
+      "products": {
+        "regular": {
+          "median": 23.99,
+          "mean": 23.7,
+          "p10": 22.97,
+          "p90": 24.49,
+          "stations": 13782,
+          "excluded": 3
+        },
+        "premium": {
+          "median": 28.8,
+          "mean": 28.61,
+          "p10": 27.39,
+          "p90": 29.99,
+          "stations": 12984,
+          "excluded": 3
+        },
+        "diesel": {
+          "median": 27.0,
+          "mean": 26.98,
+          "p10": 26.84,
+          "p90": 27.4,
+          "stations": 10600,
+          "excluded": 10
+        }
+      }
+    },
+    "gas_lp": {
+      "title": "PRECIOS MÁXIMOS VIGENTES DEL 13 AL 19 DE DICIEMBRE DE 2026",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1120719/PRECIOS_MAXIMOS_VIGENTES_DEL_13_AL_19_DE_DICIEMBRE_DE_2026.pdf",
+      "page": "https://www.gob.mx/cne/documentos/precios-maximos-aplicables-de-gas-lp-399897",
+      "valid_from": "2026-12-13",
+      "valid_to": "2026-12-19"
+    }
+  }
+}
