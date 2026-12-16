@@ -4,9 +4,10 @@
   "dof": {
     "source": "https://sidof.segob.gob.mx/dof/sidof/notas/15-12-2026",
     "editions": [
-      "matutina"
+      "matutina",
+      "vespertina"
     ],
-    "notes_reviewed": 32,
+    "notes_reviewed": 35,
     "items": [
       {
         "id": "dof-5807611",
@@ -50,7 +51,24 @@
       }
     ]
   },
-  "authorities": [],
+  "authorities": [
+    {
+      "id": "gobmx-cne-documentos-sesion-del-mes-de-diciembre-de-2026",
+      "agency": "CNE",
+      "section": "documentos",
+      "kind": "Documento",
+      "title": "Sesión del mes de Diciembre de 2026",
+      "url": "https://www.gob.mx/cne/documentos/sesion-del-mes-de-diciembre-de-2026",
+      "published": "2026-12-15T10:41:00-06:00",
+      "subsectors": [
+        "general"
+      ],
+      "agencies": [
+        "CNE"
+      ],
+      "matched": []
+    }
+  ],
   "markets": {
     "fix": {
       "value": 19.8735,
@@ -120,7 +138,7 @@
       }
     ],
     "fuel": {
-      "stations": 15788,
+      "stations": 16050,
       "unit": "MXN/l",
       "source": "https://publicacionexterna.azurewebsites.net/publicaciones/prices",
       "products": {
@@ -128,23 +146,23 @@
           "median": 23.99,
           "mean": 23.7,
           "p10": 22.97,
-          "p90": 24.49,
+          "p90": 24.48,
           "stations": 13782,
           "excluded": 3
         },
         "premium": {
-          "median": 28.8,
+          "median": 28.84,
           "mean": 28.61,
           "p10": 27.39,
           "p90": 29.99,
-          "stations": 12984,
+          "stations": 12986,
           "excluded": 3
         },
         "diesel": {
           "median": 27.0,
           "mean": 26.98,
-          "p10": 26.84,
-          "p90": 27.4,
+          "p10": 26.85,
+          "p90": 27.39,
           "stations": 10600,
           "excluded": 10
         }

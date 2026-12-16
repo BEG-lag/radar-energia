@@ -3,12 +3,13 @@
   "date": "2026-12-15",
   "dof": {
     "editions": [
-      "matutina"
+      "matutina",
+      "vespertina"
     ],
-    "notes_reviewed": 32,
+    "notes_reviewed": 35,
     "energy_items": 2
   },
-  "items_total": 168,
+  "items_total": 169,
   "week": {
     "start": "2026-12-14",
     "end": "2026-12-20",
@@ -19,7 +20,7 @@
       "petroliferos": 1,
       "renovables": 0,
       "mineria": 0,
-      "general": 0
+      "general": 1
     }
   },
   "month": {
@@ -32,7 +33,7 @@
       "petroliferos": 11,
       "renovables": 1,
       "mineria": 0,
-      "general": 6
+      "general": 7
     }
   },
   "fix": {
@@ -96,10 +97,10 @@
     },
     "premium": {
       "date": "2026-12-15",
-      "value": 28.8,
+      "value": 28.84,
       "previous_date": "2026-12-14",
       "previous": 28.79,
-      "delta": 0.01
+      "delta": 0.05
     },
     "diesel": {
       "date": "2026-12-15",
