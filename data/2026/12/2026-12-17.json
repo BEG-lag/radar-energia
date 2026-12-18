@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-17",
+  "dof": {
+    "source": "https://sidof.segob.gob.mx/dof/sidof/notas/17-12-2026",
+    "editions": [
+      "matutina"
+    ],
+    "notes_reviewed": 37,
+    "items": [
+      {
+        "id": "dof-5807972",
+        "dof_id": 5807972,
+        "edition": "matutina",
+        "issuer": "CENTRO NACIONAL DE CONTROL DE ENERGIA",
+        "title": "Acuerdo por el que se reforman, adicionan y derogan diversas disposiciones del Estatuto Orgánico del Centro Nacional de Control de Energía.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5807972&fecha=17/12/2026",
+        "subsectors": [
+          "electricidad"
+        ],
+        "agencies": [
+          "CENACE"
+        ],
+        "matched": [
+          "Centro Nacional de Control de Energía",
+          "energía"
+        ]
+      },
+      {
+        "id": "dof-5807980",
+        "dof_id": 5807980,
+        "edition": "matutina",
+        "issuer": "COMISION FEDERAL DE ELECTRICIDAD",
+        "title": "Nota Aclaratoria a las Modificaciones al Estatuto Orgánico de la Empresa Pública del Estado, Comisión Federal de Electricidad, publicadas el 9 de octubre de 2026.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5807980&fecha=17/12/2026",
+        "subsectors": [
+          "electricidad"
+        ],
+        "agencies": [
+          "CFE"
+        ],
+        "matched": [
+          "eléctric*",
+          "electricidad",
+          "Comisión Federal de Electricidad"
+        ]
+      },
+      {
+        "id": "dof-5807982",
+        "dof_id": 5807982,
+        "edition": "matutina",
+        "issuer": "PETROLEOS MEXICANOS",
+        "title": "Lineamientos de los Proyectos de Obra y Servicios Desarrollados y Financiados por Terceros de la Empresa Pública del Estado, Petróleos Mexicanos.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5807982&fecha=17/12/2026",
+        "subsectors": [
+          "hidrocarburos"
+        ],
+        "agencies": [
+          "Pemex"
+        ],
+        "matched": [
+          "petróleo*",
+          "Petróleos Mexicanos"
+        ]
+      }
+    ]
+  },
+  "authorities": [
+    {
+      "id": "gobmx-cne-prensa-la-cne-invita-a-las-personas-que-realizan-despacho-para-autoconsumo-de-petroliferos-a-aprovechar-el-periodo-de-registro",
+      "agency": "CNE",
+      "section": "prensa",
+      "kind": "Comunicado",
+      "title": "La CNE invita a las personas que realizan despacho para autoconsumo de petrolíferos a aprovechar el periodo de registro",
+      "url": "https://www.gob.mx/cne/prensa/la-cne-invita-a-las-personas-que-realizan-despacho-para-autoconsumo-de-petroliferos-a-aprovechar-el-periodo-de-registro",
+      "published": "2026-12-17T13:08:00-06:00",
+      "subsectors": [
+        "petroliferos"
+      ],
+      "agencies": [
+        "CNE"
+      ],
+      "matched": [
+        "petrolífero*",
+        "CNE"
+      ]
+    }
+  ],
+  "markets": {
+    "fix": {
+      "value": 19.966,
+      "unit": "MXN/USD",
+      "source": "https://sidof.segob.gob.mx/dof/sidof/indicadores/17-12-2026"
+    },
+    "zonal_prices": [
+      {
+        "system": "SIN",
+        "zone": "MONTERREY",
+        "name": "Monterrey",
+        "avg": 1184.44,
+        "min": 504.78,
+        "max": 3014.99,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/MONTERREY/2026/12/17/2026/12/17/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "GUADALAJARA",
+        "name": "Guadalajara",
+        "avg": 1677.81,
+        "min": 589.12,
+        "max": 4600.14,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/GUADALAJARA/2026/12/17/2026/12/17/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "PUEBLA",
+        "name": "Puebla",
+        "avg": 1611.6,
+        "min": 591.6,
+        "max": 4302.56,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/PUEBLA/2026/12/17/2026/12/17/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "MERIDA",
+        "name": "Mérida",
+        "avg": 1608.56,
+        "min": 612.72,
+        "max": 4193.97,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/MERIDA/2026/12/17/2026/12/17/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "HERMOSILLO",
+        "name": "Hermosillo",
+        "avg": 300.8,
+        "min": -39.25,
+        "max": 526.23,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/HERMOSILLO/2026/12/17/2026/12/17/JSON"
+      },
+      {
+        "system": "BCA",
+        "zone": "MEXICALI",
+        "name": "Mexicali",
+        "avg": 557.93,
+        "min": 466.51,
+        "max": 805.26,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/BCA/MDA/MEXICALI/2026/12/17/2026/12/17/JSON"
+      }
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-16",
+  "dof": {
+    "source": "https://sidof.segob.gob.mx/dof/sidof/notas/16-12-2026",
+    "editions": [
+      "matutina",
+      "vespertina"
+    ],
+    "notes_reviewed": 53,
+    "items": [
+      {
+        "id": "dof-5807827",
+        "dof_id": 5807827,
+        "edition": "matutina",
+        "issuer": "CENTRO NACIONAL DE CONTROL DEL GAS NATURAL",
+        "title": "Calendario mensual de presupuesto autorizado 2027 del Centro Nacional de Control del Gas Natural.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5807827&fecha=16/12/2026",
+        "subsectors": [
+          "gas-natural"
+        ],
+        "agencies": [
+          "CENAGAS"
+        ],
+        "matched": [
+          "gas natural",
+          "Centro Nacional de Control del Gas Natural"
+        ]
+      },
+      {
+        "id": "dof-5807903",
+        "dof_id": 5807903,
+        "edition": "vespertina",
+        "issuer": "SECRETARIA DE ENERGIA",
+        "title": "Acuerdo de la Comisión Nacional de Energía por el que se establece el Programa de Registro de personas que cuentan con instalaciones en las que se realiza la actividad de Almacenamiento para Usos Propios de Petrolíferos.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5807903&fecha=16/12/2026",
+        "subsectors": [
+          "petroliferos"
+        ],
+        "agencies": [
+          "CNE"
+        ],
+        "matched": [
+          "petrolífero*",
+          "energía",
+          "Comisión Nacional de Energía"
+        ]
+      }
+    ]
+  },
+  "authorities": [],
+  "markets": {
+    "fix": {
+      "value": 19.8737,
+      "unit": "MXN/USD",
+      "source": "https://sidof.segob.gob.mx/dof/sidof/indicadores/16-12-2026"
+    },
+    "zonal_prices": [
+      {
+        "system": "SIN",
+        "zone": "MONTERREY",
+        "name": "Monterrey",
+        "avg": 694.69,
+        "min": 418.25,
+        "max": 1448.17,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/MONTERREY/2026/12/16/2026/12/16/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "GUADALAJARA",
+        "name": "Guadalajara",
+        "avg": 990.24,
+        "min": 549.63,
+        "max": 2533.28,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/GUADALAJARA/2026/12/16/2026/12/16/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "PUEBLA",
+        "name": "Puebla",
+        "avg": 1087.9,
+        "min": 555.89,
+        "max": 3227.73,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/PUEBLA/2026/12/16/2026/12/16/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "MERIDA",
+        "name": "Mérida",
+        "avg": 1074.57,
+        "min": 565.3,
+        "max": 3127.22,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/MERIDA/2026/12/16/2026/12/16/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "HERMOSILLO",
+        "name": "Hermosillo",
+        "avg": 441.4,
+        "min": 63.88,
+        "max": 815.75,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/HERMOSILLO/2026/12/16/2026/12/16/JSON"
+      },
+      {
+        "system": "BCA",
+        "zone": "MEXICALI",
+        "name": "Mexicali",
+        "avg": 588.76,
+        "min": 437.5,
+        "max": 1181.45,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/BCA/MDA/MEXICALI/2026/12/16/2026/12/16/JSON"
+      }
+    ]
+  }
+}

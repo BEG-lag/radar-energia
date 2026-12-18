@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-18",
+  "dof": {
+    "source": "https://sidof.segob.gob.mx/dof/sidof/notas/18-12-2026",
+    "editions": [
+      "matutina"
+    ],
+    "notes_reviewed": 42,
+    "items": [
+      {
+        "id": "dof-5808117",
+        "dof_id": 5808117,
+        "edition": "matutina",
+        "issuer": "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES",
+        "title": "Disposiciones Administrativas de Carácter General que establecen los Lineamientos para el requerimiento de Seguros con los que deben contar los Regulados que lleven a cabo obras y/o actividades de Reconocimiento y Exploración Superficial, Exploración y Extracción de Hidrocarburos, Tratamiento y Refinación de Petróleo y Procesamiento de Gas Natural.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808117&fecha=18/12/2026",
+        "subsectors": [
+          "hidrocarburos",
+          "gas-natural"
+        ],
+        "agencies": [],
+        "matched": [
+          "hidrocarburo*",
+          "petróleo*",
+          "exploración y extracción",
+          "gas natural"
+        ]
+      },
+      {
+        "id": "dof-5808119",
+        "dof_id": 5808119,
+        "edition": "matutina",
+        "issuer": "SECRETARIA DE ENERGIA",
+        "title": "Acuerdo por el que se emiten las disposiciones administrativas de carácter general para la planeación vinculante en la evaluación de las solicitudes de permisos y autorizaciones en materia de biocombustibles.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808119&fecha=18/12/2026",
+        "subsectors": [
+          "renovables"
+        ],
+        "agencies": [
+          "SENER"
+        ],
+        "matched": [
+          "biocombustible*"
+        ]
+      },
+      {
+        "id": "dof-5808120",
+        "dof_id": 5808120,
+        "edition": "matutina",
+        "issuer": "SECRETARIA DE ENERGIA",
+        "title": "Acuerdo por el que se emiten las disposiciones administrativas de carácter general para la planeación vinculante en la evaluación de solicitudes de permisos y concesiones en materia de geotermia.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808120&fecha=18/12/2026",
+        "subsectors": [
+          "renovables"
+        ],
+        "agencies": [
+          "SENER"
+        ],
+        "matched": [
+          "geotermia"
+        ]
+      },
+      {
+        "id": "dof-5808121",
+        "dof_id": 5808121,
+        "edition": "matutina",
+        "issuer": "SECRETARIA DE ENERGIA",
+        "title": "Calendario de presupuesto autorizado a la Secretaría de Energía, para el ejercicio fiscal 2027.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808121&fecha=18/12/2026",
+        "subsectors": [
+          "general"
+        ],
+        "agencies": [
+          "SENER"
+        ],
+        "matched": [
+          "energía",
+          "Secretaría de Energía"
+        ]
+      }
+    ]
+  },
+  "authorities": [],
+  "markets": {
+    "fix": {
+      "value": 19.9257,
+      "unit": "MXN/USD",
+      "source": "https://sidof.segob.gob.mx/dof/sidof/indicadores/18-12-2026"
+    },
+    "zonal_prices": [
+      {
+        "system": "SIN",
+        "zone": "MONTERREY",
+        "name": "Monterrey",
+        "avg": 1194.69,
+        "min": 561.13,
+        "max": 2777.34,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/MONTERREY/2026/12/18/2026/12/18/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "GUADALAJARA",
+        "name": "Guadalajara",
+        "avg": 1648.61,
+        "min": 625.93,
+        "max": 4267.86,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/GUADALAJARA/2026/12/18/2026/12/18/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "PUEBLA",
+        "name": "Puebla",
+        "avg": 1592.46,
+        "min": 638.15,
+        "max": 4054.17,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/PUEBLA/2026/12/18/2026/12/18/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "MERIDA",
+        "name": "Mérida",
+        "avg": 1400.19,
+        "min": -16.9,
+        "max": 4076.36,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/MERIDA/2026/12/18/2026/12/18/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "HERMOSILLO",
+        "name": "Hermosillo",
+        "avg": 324.18,
+        "min": 21.83,
+        "max": 558.11,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/HERMOSILLO/2026/12/18/2026/12/18/JSON"
+      },
+      {
+        "system": "BCA",
+        "zone": "MEXICALI",
+        "name": "Mexicali",
+        "avg": 502.07,
+        "min": 467.23,
+        "max": 678.49,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/BCA/MDA/MEXICALI/2026/12/18/2026/12/18/JSON"
+      }
+    ],
+    "fuel": {
+      "stations": 16534,
+      "unit": "MXN/l",
+      "source": "https://publicacionexterna.azurewebsites.net/publicaciones/prices",
+      "products": {
+        "regular": {
+          "median": 23.99,
+          "mean": 23.71,
+          "p10": 22.98,
+          "p90": 24.49,
+          "stations": 13790,
+          "excluded": 3
+        },
+        "premium": {
+          "median": 28.85,
+          "mean": 28.62,
+          "p10": 27.4,
+          "p90": 29.99,
+          "stations": 12991,
+          "excluded": 3
+        },
+        "diesel": {
+          "median": 27.0,
+          "mean": 26.98,
+          "p10": 26.84,
+          "p90": 27.32,
+          "stations": 10607,
+          "excluded": 10
+        }
+      }
+    },
+    "gas_lp": {
+      "title": "PRECIOS MÁXIMOS VIGENTES DEL 13 AL 19 DE DICIEMBRE DE 2026",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1120719/PRECIOS_MAXIMOS_VIGENTES_DEL_13_AL_19_DE_DICIEMBRE_DE_2026.pdf",
+      "page": "https://www.gob.mx/cne/documentos/precios-maximos-aplicables-de-gas-lp-399897",
+      "valid_from": "2026-12-13",
+      "valid_to": "2026-12-19"
+    }
+  }
+}

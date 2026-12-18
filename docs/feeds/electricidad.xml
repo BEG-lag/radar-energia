@@ -5,10 +5,28 @@
   <link rel="self" type="application/atom+xml" href="https://beg-lag.github.io/radar-energia/feeds/electricidad.xml"/>
   <link rel="alternate" type="text/html" href="https://beg-lag.github.io/radar-energia/"/>
   <id>https://beg-lag.github.io/radar-energia/feeds/electricidad.xml</id>
-  <updated>2026-12-14T07:00:00-06:00</updated>
+  <updated>2026-12-17T07:00:00-06:00</updated>
   <author><name>Benjamín Esponda García · PIVOTEK</name><uri>https://pivotek.mx</uri></author>
   <generator uri="https://github.com/BEG-lag/radar-energia">radar-energia</generator>
   <rights>Información pública recopilada automáticamente. No constituye asesoría legal. Solo el DOF y las autoridades emisoras son fuente oficial.</rights>
+  <entry>
+    <title>Nota Aclaratoria a las Modificaciones al Estatuto Orgánico de la Empresa Pública del Estado, Comisión Federal de Electricidad, publicadas el 9 de octubre de 2026.</title>
+    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5807980&amp;fecha=17/12/2026"/>
+    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5807980</id>
+    <updated>2026-12-17T07:00:00-06:00</updated>
+    <category term="electricidad" label="Electricidad"/>
+    <category term="CFE" label="Comisión Federal de Electricidad"/>
+    <summary>DOF, edición matutina. COMISION FEDERAL DE ELECTRICIDAD. Electricidad. CFE.</summary>
+  </entry>
+  <entry>
+    <title>Acuerdo por el que se reforman, adicionan y derogan diversas disposiciones del Estatuto Orgánico del Centro Nacional de Control de Energía.</title>
+    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5807972&amp;fecha=17/12/2026"/>
+    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5807972</id>
+    <updated>2026-12-17T07:00:00-06:00</updated>
+    <category term="electricidad" label="Electricidad"/>
+    <category term="CENACE" label="Centro Nacional de Control de Energía"/>
+    <summary>DOF, edición matutina. CENTRO NACIONAL DE CONTROL DE ENERGIA. Electricidad. CENACE.</summary>
+  </entry>
   <entry>
     <title>Acuerdo por el que se dan a conocer los días que no se consideran hábiles por el Centro Nacional de Control de Energía para el año 2027, así como el horario de atención al público.</title>
     <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5807549&amp;fecha=14/12/2026"/>
