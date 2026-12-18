@@ -42,6 +42,26 @@ class Report:
         return result
 
 
+def _drop_redated(
+    records: dict[date, dict[str, Any]], current: dict[str, date], root: Path
+) -> None:
+    """Keep each gob.mx item only on the day it is published on now.
+
+    gob.mx sometimes republishes a page with a new date. The id comes from the address, so
+    the item would stay on its old day too, and twice in the archive. Days outside the update
+    range are loaded only if they hold one of those items.
+    """
+    for path in sorted(root.glob("[0-9]*/[0-9]*/*.json")):
+        day = date.fromisoformat(path.stem)
+        record = records.get(day) or store.load(day, root)
+        if record and any(current.get(i["id"], day) != day for i in record["authorities"]):
+            records[day] = record
+    for day, record in records.items():
+        record["authorities"] = [
+            i for i in record["authorities"] if current.get(i["id"], day) == day
+        ]
+
+
 def update(
     start: date,
     end: date,
@@ -72,6 +92,7 @@ def update(
             if day in records and rows:
                 records[day]["markets"]["zonal_prices"] = rows
 
+        moved: dict[str, date] = {}  # gob.mx item -> the day it is published on now
         for archive in gobmx.ARCHIVES:
             name = f"gobmx:{archive.slug}:{archive.section}"
             items = report.run(name, gobmx.fetch_archive, client, archive, start, end, max_pages)
@@ -83,6 +104,9 @@ def update(
                     merged = {i["id"]: i for i in records[day]["authorities"]}
                     merged.update({i["id"]: i for i in fresh})
                     records[day]["authorities"] = list(merged.values())
+                    moved.update({i["id"]: day for i in fresh})
+
+        _drop_redated(records, moved, root)
 
         if today in records:
             summary = report.run("cne:gasolinas-diesel", fuel.fetch, client)

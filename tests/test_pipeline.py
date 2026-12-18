@@ -119,3 +119,30 @@ def test_store_is_deterministic(tmp_path: Path) -> None:
     record["authorities"] = []
     assert store.save(record, tmp_path)
     assert not store.save(json.loads(store.dumps(record)), tmp_path)
+
+
+def test_item_republished_with_a_new_date_moves_to_its_new_day(data: Path) -> None:
+    """gob.mx redated a CNE release in December 2026 and it was stored on both days."""
+    day, item = next(
+        (day, record["authorities"][0])
+        for day in (date(2026, 11, 5), date(2026, 11, 6), date(2026, 11, 7))
+        if (record := store.load(day, data)) and record["authorities"]
+    )
+    # The same page, stored earlier with the date it had then: before the update range.
+    old_day = date(2026, 11, 2)
+    old = store.new_record(old_day)
+    other = {**item, "id": "gobmx-cne-prensa-otra", "published": "2026-11-02T10:00:00-06:00"}
+    old["authorities"] = [{**item, "published": "2026-11-02T10:00:00-06:00"}, other]
+    store.save(old, data)
+
+    report = run(data)
+
+    where = [
+        path.stem
+        for path in sorted(data.glob("[0-9]*/[0-9]*/*.json"))
+        for i in json.loads(path.read_text(encoding="utf-8"))["authorities"]
+        if i["id"] == item["id"]
+    ]
+    assert where == [day.isoformat()]
+    assert [i["id"] for i in store.load(old_day, data)["authorities"]] == [other["id"]]
+    assert old_day.isoformat() in report.changed
