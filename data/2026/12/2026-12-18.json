@@ -163,7 +163,27 @@
       }
     ]
   },
-  "authorities": [],
+  "authorities": [
+    {
+      "id": "gobmx-asea-prensa-la-asea-fortalece-el-marco-regulatorio-en-materia-de-seguros-para-las-actividades-del-sector-hidrocarburos",
+      "agency": "ASEA",
+      "section": "prensa",
+      "kind": "Comunicado",
+      "title": "La ASEA fortalece el marco regulatorio en materia de seguros para las actividades del Sector Hidrocarburos",
+      "url": "https://www.gob.mx/asea/prensa/la-asea-fortalece-el-marco-regulatorio-en-materia-de-seguros-para-las-actividades-del-sector-hidrocarburos",
+      "published": "2026-12-18T20:07:00-06:00",
+      "subsectors": [
+        "hidrocarburos"
+      ],
+      "agencies": [
+        "ASEA"
+      ],
+      "matched": [
+        "hidrocarburo*",
+        "ASEA"
+      ]
+    }
+  ],
   "markets": {
     "fix": {
       "value": 19.9257,

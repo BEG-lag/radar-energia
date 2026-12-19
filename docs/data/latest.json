@@ -2,13 +2,13 @@
   "version": "1.0.0",
   "date": "2026-12-19",
   "dof": null,
-  "items_total": 184,
+  "items_total": 185,
   "week": {
     "start": "2026-12-14",
     "end": "2026-12-20",
     "by_subsector": {
       "electricidad": 4,
-      "hidrocarburos": 4,
+      "hidrocarburos": 5,
       "gas-natural": 2,
       "petroliferos": 6,
       "renovables": 2,
@@ -21,7 +21,7 @@
     "end": "2026-12-31",
     "by_subsector": {
       "electricidad": 8,
-      "hidrocarburos": 5,
+      "hidrocarburos": 6,
       "gas-natural": 4,
       "petroliferos": 16,
       "renovables": 3,
