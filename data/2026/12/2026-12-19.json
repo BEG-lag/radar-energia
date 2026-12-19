@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-19",
+  "dof": null,
+  "authorities": [],
+  "markets": {
+    "zonal_prices": [
+      {
+        "system": "SIN",
+        "zone": "MONTERREY",
+        "name": "Monterrey",
+        "avg": 712.61,
+        "min": 483.71,
+        "max": 1370.27,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/MONTERREY/2026/12/19/2026/12/19/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "GUADALAJARA",
+        "name": "Guadalajara",
+        "avg": 815.84,
+        "min": 544.48,
+        "max": 1542.99,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/GUADALAJARA/2026/12/19/2026/12/19/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "PUEBLA",
+        "name": "Puebla",
+        "avg": 832.38,
+        "min": 548.42,
+        "max": 1620.22,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/PUEBLA/2026/12/19/2026/12/19/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "MERIDA",
+        "name": "Mérida",
+        "avg": 836.33,
+        "min": 533.61,
+        "max": 1621.46,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/MERIDA/2026/12/19/2026/12/19/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "HERMOSILLO",
+        "name": "Hermosillo",
+        "avg": 499.53,
+        "min": 104.65,
+        "max": 1187.94,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/HERMOSILLO/2026/12/19/2026/12/19/JSON"
+      },
+      {
+        "system": "BCA",
+        "zone": "MEXICALI",
+        "name": "Mexicali",
+        "avg": 443.77,
+        "min": 351.59,
+        "max": 488.96,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/BCA/MDA/MEXICALI/2026/12/19/2026/12/19/JSON"
+      }
+    ],
+    "fuel": {
+      "stations": 15373,
+      "unit": "MXN/l",
+      "source": "https://publicacionexterna.azurewebsites.net/publicaciones/prices",
+      "products": {
+        "regular": {
+          "median": 23.99,
+          "mean": 23.71,
+          "p10": 22.99,
+          "p90": 24.49,
+          "stations": 13791,
+          "excluded": 3
+        },
+        "premium": {
+          "median": 28.88,
+          "mean": 28.63,
+          "p10": 27.4,
+          "p90": 29.99,
+          "stations": 12990,
+          "excluded": 5
+        },
+        "diesel": {
+          "median": 27.0,
+          "mean": 26.97,
+          "p10": 26.84,
+          "p90": 27.31,
+          "stations": 10615,
+          "excluded": 9
+        }
+      }
+    },
+    "gas_lp": {
+      "title": "PRECIOS MÁXIMOS VIGENTES DEL 13 AL 19 DE DICIEMBRE DE 2026",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1120719/PRECIOS_MAXIMOS_VIGENTES_DEL_13_AL_19_DE_DICIEMBRE_DE_2026.pdf",
+      "page": "https://www.gob.mx/cne/documentos/precios-maximos-aplicables-de-gas-lp-399897",
+      "valid_from": "2026-12-13",
+      "valid_to": "2026-12-19"
+    }
+  }
+}

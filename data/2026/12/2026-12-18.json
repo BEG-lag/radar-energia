@@ -4,9 +4,10 @@
   "dof": {
     "source": "https://sidof.segob.gob.mx/dof/sidof/notas/18-12-2026",
     "editions": [
-      "matutina"
+      "matutina",
+      "vespertina"
     ],
-    "notes_reviewed": 42,
+    "notes_reviewed": 57,
     "items": [
       {
         "id": "dof-5808117",
@@ -77,6 +78,87 @@
         "matched": [
           "energía",
           "Secretaría de Energía"
+        ]
+      },
+      {
+        "id": "dof-5808220",
+        "dof_id": 5808220,
+        "edition": "vespertina",
+        "issuer": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+        "title": "Acuerdo por el que se dan a conocer los porcentajes, los montos del estímulo fiscal y las cuotas disminuidas del impuesto especial sobre producción y servicios, así como las cantidades por litro aplicables a los combustibles que se indican, correspondientes al periodo que se especifica.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808220&fecha=18/12/2026",
+        "subsectors": [
+          "petroliferos"
+        ],
+        "agencies": [],
+        "matched": [
+          "combustible*"
+        ]
+      },
+      {
+        "id": "dof-5808221",
+        "dof_id": 5808221,
+        "edition": "vespertina",
+        "issuer": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+        "title": "Acuerdo por el cual se dan a conocer los montos de los estímulos fiscales aplicables a la enajenación de gasolinas en la región fronteriza con los Estados Unidos de América, correspondientes al periodo que se especifica.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808221&fecha=18/12/2026",
+        "subsectors": [
+          "petroliferos"
+        ],
+        "agencies": [],
+        "matched": [
+          "gasolina*"
+        ]
+      },
+      {
+        "id": "dof-5808222",
+        "dof_id": 5808222,
+        "edition": "vespertina",
+        "issuer": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+        "title": "Acuerdo por el cual se dan a conocer los montos de los estímulos fiscales aplicables a la enajenación de gasolinas en la región fronteriza con Guatemala, correspondientes al periodo que se especifica.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808222&fecha=18/12/2026",
+        "subsectors": [
+          "petroliferos"
+        ],
+        "agencies": [],
+        "matched": [
+          "gasolina*"
+        ]
+      },
+      {
+        "id": "dof-5808224",
+        "dof_id": 5808224,
+        "edition": "vespertina",
+        "issuer": "SECRETARIA DE ENERGIA",
+        "title": "Acuerdo por el que se dan a conocer los días inhábiles en la Comisión Nacional de Energía para el mes de diciembre de 2026 y el año 2027.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808224&fecha=18/12/2026",
+        "subsectors": [
+          "general"
+        ],
+        "agencies": [
+          "CNE"
+        ],
+        "matched": [
+          "energía",
+          "Comisión Nacional de Energía"
+        ]
+      },
+      {
+        "id": "dof-5808240",
+        "dof_id": 5808240,
+        "edition": "vespertina",
+        "issuer": "CENTRO NACIONAL DE CONTROL DE ENERGIA",
+        "title": "Calendario de presupuesto autorizado al Centro Nacional de Control de Energía, para el ejercicio fiscal 2027.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808240&fecha=18/12/2026",
+        "subsectors": [
+          "electricidad"
+        ],
+        "agencies": [
+          "CENACE"
+        ],
+        "matched": [
+          "Centro Nacional de Control de Energía",
+          "energía"
         ]
       }
     ]
