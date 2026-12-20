@@ -1,7 +1,14 @@
 {
   "schema_version": 1,
   "date": "2026-12-19",
-  "dof": null,
+  "dof": {
+    "source": "https://sidof.segob.gob.mx/dof/sidof/notas/19-12-2026",
+    "editions": [
+      "vespertina"
+    ],
+    "notes_reviewed": 1,
+    "items": []
+  },
   "authorities": [],
   "markets": {
     "zonal_prices": [
