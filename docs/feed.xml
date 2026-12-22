@@ -5,10 +5,53 @@
   <link rel="self" type="application/atom+xml" href="https://beg-lag.github.io/radar-energia/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://beg-lag.github.io/radar-energia/"/>
   <id>https://beg-lag.github.io/radar-energia/feed.xml</id>
-  <updated>2026-12-18T20:07:00-06:00</updated>
+  <updated>2026-12-22T07:00:00-06:00</updated>
   <author><name>Benjamín Esponda García · PIVOTEK</name><uri>https://pivotek.mx</uri></author>
   <generator uri="https://github.com/BEG-lag/radar-energia">radar-energia</generator>
   <rights>Información pública recopilada automáticamente. No constituye asesoría legal. Solo el DOF y las autoridades emisoras son fuente oficial.</rights>
+  <entry>
+    <title>Nota Aclaratoria a las tarifas finales del Suministro Básico que deberá aplicar la Comisión Federal de Electricidad, en la modalidad de suministradora de Servicios Básicos a sus usuarios, a partir del 1 de noviembre de 2026.</title>
+    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5808387&amp;fecha=22/12/2026"/>
+    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5808387</id>
+    <updated>2026-12-22T07:00:00-06:00</updated>
+    <category term="electricidad" label="Electricidad"/>
+    <category term="CFE" label="Comisión Federal de Electricidad"/>
+    <summary>DOF, edición matutina. COMISION FEDERAL DE ELECTRICIDAD. Electricidad. CFE.</summary>
+  </entry>
+  <entry>
+    <title>Acuerdo por el que se determinan los días de suspensión de labores de las unidades administrativas del Centro Nacional de Control del Gas Natural para el año 2027.</title>
+    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5808376&amp;fecha=22/12/2026"/>
+    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5808376</id>
+    <updated>2026-12-22T07:00:00-06:00</updated>
+    <category term="gas-natural" label="Gas natural"/>
+    <category term="CENAGAS" label="Centro Nacional de Control del Gas Natural"/>
+    <summary>DOF, edición matutina. CENTRO NACIONAL DE CONTROL DEL GAS NATURAL. Gas natural. CENAGAS.</summary>
+  </entry>
+  <entry>
+    <title>Circular por la que se comunica a las dependencias y entidades de la Administración Pública Federal, a la Fiscalía General de la República, a las entidades federativas, a los municipios y a las demarcaciones territoriales de la Ciudad de México, que deberán abstenerse de aceptar propuestas o celebrar contratos con la empresa "Energía Solar y Proyectos de Ingeniería, S.A. de C.V." y la persona física que la representó, el ciudadano Marco Adrián Reyes Arroyo, incluso cuando este último pretenda representar a empresas diversas a la sancionada.</title>
+    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5808356&amp;fecha=22/12/2026"/>
+    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5808356</id>
+    <updated>2026-12-22T07:00:00-06:00</updated>
+    <category term="renovables" label="Renovables"/>
+    <summary>DOF, edición matutina. SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO. Renovables.</summary>
+  </entry>
+  <entry>
+    <title>Norma Oficial Mexicana NOM-025-ASEA-2026, Distribución de Petrolíferos para Aeronaves en Aeródromos.</title>
+    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5808349&amp;fecha=22/12/2026"/>
+    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5808349</id>
+    <updated>2026-12-22T07:00:00-06:00</updated>
+    <category term="petroliferos" label="Petrolíferos"/>
+    <category term="ASEA" label="Agencia de Seguridad, Energía y Ambiente"/>
+    <summary>DOF, edición matutina. SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES. Petrolíferos. ASEA.</summary>
+  </entry>
+  <entry>
+    <title>Acuerdo por el que se dan a conocer los estímulos fiscales a la gasolina y al diésel en los sectores pesquero y agropecuario para el mes de enero de 2027.</title>
+    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5808345&amp;fecha=22/12/2026"/>
+    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5808345</id>
+    <updated>2026-12-22T07:00:00-06:00</updated>
+    <category term="petroliferos" label="Petrolíferos"/>
+    <summary>DOF, edición matutina. SECRETARIA DE HACIENDA Y CREDITO PUBLICO. Petrolíferos.</summary>
+  </entry>
   <entry>
     <title>La ASEA fortalece el marco regulatorio en materia de seguros para las actividades del Sector Hidrocarburos</title>
     <link rel="alternate" href="https://www.gob.mx/asea/prensa/la-asea-fortalece-el-marco-regulatorio-en-materia-de-seguros-para-las-actividades-del-sector-hidrocarburos"/>
@@ -833,47 +876,5 @@
     <category term="general" label="Energía (general)"/>
     <category term="ASEA" label="Agencia de Seguridad, Energía y Ambiente"/>
     <summary>ASEA en gob.mx. Comunicado. Energía (general). ASEA.</summary>
-  </entry>
-  <entry>
-    <title>Acuerdo por el cual se dan a conocer los montos de los estímulos fiscales aplicables a la enajenación de gasolinas en la región fronteriza con Guatemala, correspondientes al periodo que se especifica.</title>
-    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5802084&amp;fecha=23/10/2026"/>
-    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5802084</id>
-    <updated>2026-10-23T07:00:00-06:00</updated>
-    <category term="petroliferos" label="Petrolíferos"/>
-    <summary>DOF, edición vespertina. SECRETARIA DE HACIENDA Y CREDITO PUBLICO. Petrolíferos.</summary>
-  </entry>
-  <entry>
-    <title>Acuerdo por el cual se dan a conocer los montos de los estímulos fiscales aplicables a la enajenación de gasolinas en la región fronteriza con los Estados Unidos de América, correspondientes al periodo que se especifica.</title>
-    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5802083&amp;fecha=23/10/2026"/>
-    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5802083</id>
-    <updated>2026-10-23T07:00:00-06:00</updated>
-    <category term="petroliferos" label="Petrolíferos"/>
-    <summary>DOF, edición vespertina. SECRETARIA DE HACIENDA Y CREDITO PUBLICO. Petrolíferos.</summary>
-  </entry>
-  <entry>
-    <title>Acuerdo por el que se dan a conocer los porcentajes, los montos del estímulo fiscal y las cuotas disminuidas del impuesto especial sobre producción y servicios, así como las cantidades por litro aplicables a los combustibles que se indican, correspondientes al periodo que se especifica.</title>
-    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5802082&amp;fecha=23/10/2026"/>
-    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5802082</id>
-    <updated>2026-10-23T07:00:00-06:00</updated>
-    <category term="petroliferos" label="Petrolíferos"/>
-    <summary>DOF, edición vespertina. SECRETARIA DE HACIENDA Y CREDITO PUBLICO. Petrolíferos.</summary>
-  </entry>
-  <entry>
-    <title>Código de Conducta de la Comisión Federal de Electricidad y sus Empresas Filiales.</title>
-    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5801555&amp;fecha=20/10/2026"/>
-    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5801555</id>
-    <updated>2026-10-20T07:00:00-06:00</updated>
-    <category term="electricidad" label="Electricidad"/>
-    <category term="CFE" label="Comisión Federal de Electricidad"/>
-    <summary>DOF, edición matutina. COMISION FEDERAL DE ELECTRICIDAD. Electricidad. CFE.</summary>
-  </entry>
-  <entry>
-    <title>Código de Ética de las personas servidoras públicas de la Comisión Federal de Electricidad y personas empleadas de las Empresas Filiales.</title>
-    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5801554&amp;fecha=20/10/2026"/>
-    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5801554</id>
-    <updated>2026-10-20T07:00:00-06:00</updated>
-    <category term="electricidad" label="Electricidad"/>
-    <category term="CFE" label="Comisión Federal de Electricidad"/>
-    <summary>DOF, edición matutina. COMISION FEDERAL DE ELECTRICIDAD. Electricidad. CFE.</summary>
   </entry>
 </feed>

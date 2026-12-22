@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-22",
+  "dof": {
+    "source": "https://sidof.segob.gob.mx/dof/sidof/notas/22-12-2026",
+    "editions": [
+      "matutina"
+    ],
+    "notes_reviewed": 34,
+    "items": [
+      {
+        "id": "dof-5808345",
+        "dof_id": 5808345,
+        "edition": "matutina",
+        "issuer": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+        "title": "Acuerdo por el que se dan a conocer los estímulos fiscales a la gasolina y al diésel en los sectores pesquero y agropecuario para el mes de enero de 2027.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808345&fecha=22/12/2026",
+        "subsectors": [
+          "petroliferos"
+        ],
+        "agencies": [],
+        "matched": [
+          "gasolina*",
+          "diésel",
+          "diesel"
+        ]
+      },
+      {
+        "id": "dof-5808349",
+        "dof_id": 5808349,
+        "edition": "matutina",
+        "issuer": "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES",
+        "title": "Norma Oficial Mexicana NOM-025-ASEA-2026, Distribución de Petrolíferos para Aeronaves en Aeródromos.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808349&fecha=22/12/2026",
+        "subsectors": [
+          "petroliferos"
+        ],
+        "agencies": [
+          "ASEA"
+        ],
+        "matched": [
+          "petrolífero*",
+          "ASEA"
+        ]
+      },
+      {
+        "id": "dof-5808356",
+        "dof_id": 5808356,
+        "edition": "matutina",
+        "issuer": "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO",
+        "title": "Circular por la que se comunica a las dependencias y entidades de la Administración Pública Federal, a la Fiscalía General de la República, a las entidades federativas, a los municipios y a las demarcaciones territoriales de la Ciudad de México, que deberán abstenerse de aceptar propuestas o celebrar contratos con la empresa \"Energía Solar y Proyectos de Ingeniería, S.A. de C.V.\" y la persona física que la representó, el ciudadano Marco Adrián Reyes Arroyo, incluso cuando este último pretenda representar a empresas diversas a la sancionada.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808356&fecha=22/12/2026",
+        "subsectors": [
+          "renovables"
+        ],
+        "agencies": [],
+        "matched": [
+          "energía solar",
+          "energía"
+        ]
+      },
+      {
+        "id": "dof-5808376",
+        "dof_id": 5808376,
+        "edition": "matutina",
+        "issuer": "CENTRO NACIONAL DE CONTROL DEL GAS NATURAL",
+        "title": "Acuerdo por el que se determinan los días de suspensión de labores de las unidades administrativas del Centro Nacional de Control del Gas Natural para el año 2027.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808376&fecha=22/12/2026",
+        "subsectors": [
+          "gas-natural"
+        ],
+        "agencies": [
+          "CENAGAS"
+        ],
+        "matched": [
+          "gas natural",
+          "Centro Nacional de Control del Gas Natural"
+        ]
+      },
+      {
+        "id": "dof-5808387",
+        "dof_id": 5808387,
+        "edition": "matutina",
+        "issuer": "COMISION FEDERAL DE ELECTRICIDAD",
+        "title": "Nota Aclaratoria a las tarifas finales del Suministro Básico que deberá aplicar la Comisión Federal de Electricidad, en la modalidad de suministradora de Servicios Básicos a sus usuarios, a partir del 1 de noviembre de 2026.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808387&fecha=22/12/2026",
+        "subsectors": [
+          "electricidad"
+        ],
+        "agencies": [
+          "CFE"
+        ],
+        "matched": [
+          "eléctric*",
+          "electricidad",
+          "suministro básico",
+          "Comisión Federal de Electricidad"
+        ]
+      }
+    ]
+  },
+  "authorities": [],
+  "markets": {
+    "fix": {
+      "value": 19.9452,
+      "unit": "MXN/USD",
+      "source": "https://sidof.segob.gob.mx/dof/sidof/indicadores/22-12-2026"
+    },
+    "zonal_prices": [
+      {
+        "system": "SIN",
+        "zone": "MONTERREY",
+        "name": "Monterrey",
+        "avg": 549.05,
+        "min": 336.78,
+        "max": 1324.71,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/MONTERREY/2026/12/22/2026/12/22/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "GUADALAJARA",
+        "name": "Guadalajara",
+        "avg": 892.7,
+        "min": 402.04,
+        "max": 2575.74,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/GUADALAJARA/2026/12/22/2026/12/22/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "PUEBLA",
+        "name": "Puebla",
+        "avg": 1633.42,
+        "min": 609.67,
+        "max": 5020.67,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/PUEBLA/2026/12/22/2026/12/22/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "MERIDA",
+        "name": "Mérida",
+        "avg": 1659.38,
+        "min": 610.95,
+        "max": 4909.01,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/MERIDA/2026/12/22/2026/12/22/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "HERMOSILLO",
+        "name": "Hermosillo",
+        "avg": 378.56,
+        "min": 46.92,
+        "max": 1135.19,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/HERMOSILLO/2026/12/22/2026/12/22/JSON"
+      },
+      {
+        "system": "BCA",
+        "zone": "MEXICALI",
+        "name": "Mexicali",
+        "avg": 545.57,
+        "min": 352.74,
+        "max": 802.18,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/BCA/MDA/MEXICALI/2026/12/22/2026/12/22/JSON"
+      }
+    ],
+    "fuel": {
+      "stations": 15762,
+      "unit": "MXN/l",
+      "source": "https://publicacionexterna.azurewebsites.net/publicaciones/prices",
+      "products": {
+        "regular": {
+          "median": 23.99,
+          "mean": 23.73,
+          "p10": 22.99,
+          "p90": 24.49,
+          "stations": 13793,
+          "excluded": 3
+        },
+        "premium": {
+          "median": 28.89,
+          "mean": 28.64,
+          "p10": 27.4,
+          "p90": 29.99,
+          "stations": 12988,
+          "excluded": 5
+        },
+        "diesel": {
+          "median": 27.0,
+          "mean": 26.98,
+          "p10": 26.84,
+          "p90": 27.4,
+          "stations": 10613,
+          "excluded": 9
+        }
+      }
+    },
+    "gas_lp": {
+      "title": "PRECIOS MÁXIMOS VIGENTES DEL 20 AL 26 DE DICIEMBRE DE 2026",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1121911/PRECIOS_MAXIMOS_VIGENTES_DEL_20_AL_26_DE_DICIEMBRE_DE_2026.pdf",
+      "page": "https://www.gob.mx/cne/documentos/precios-maximos-aplicables-de-gas-lp-399897",
+      "valid_from": "2026-12-20",
+      "valid_to": "2026-12-26"
+    }
+  }
+}
