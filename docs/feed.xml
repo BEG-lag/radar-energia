@@ -5,14 +5,33 @@
   <link rel="self" type="application/atom+xml" href="https://beg-lag.github.io/radar-energia/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://beg-lag.github.io/radar-energia/"/>
   <id>https://beg-lag.github.io/radar-energia/feed.xml</id>
-  <updated>2026-12-22T07:00:00-06:00</updated>
+  <updated>2026-12-23T07:00:00-06:00</updated>
   <author><name>Benjamín Esponda García · PIVOTEK</name><uri>https://pivotek.mx</uri></author>
   <generator uri="https://github.com/BEG-lag/radar-energia">radar-energia</generator>
   <rights>Información pública recopilada automáticamente. No constituye asesoría legal. Solo el DOF y las autoridades emisoras son fuente oficial.</rights>
   <entry>
+    <title>Convocatoria dirigida a las unidades de inspección interesadas en obtener la Aprobación para evaluar la conformidad de la Norma Oficial Mexicana NOM-022-ASEA- 2026, Instalaciones de Compresión de Gas Natural para la carga de Módulos de Almacenamiento Transportables y Estaciones de Servicio con fin Específico para Expendio al Público de Gas Natural Comprimido para vehículos automotores (cancela a la NOM-010-ASEA-2016, Gas Natural Comprimido (GNC). Requisitos mínimos de seguridad para Terminales de Carga y Terminales de Descarga de Módulos de almacenamiento transportables y Estaciones de Suministro de vehículos automotores).</title>
+    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5808808&amp;fecha=23/12/2026"/>
+    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5808808</id>
+    <updated>2026-12-23T07:00:00-06:00</updated>
+    <category term="gas-natural" label="Gas natural"/>
+    <category term="petroliferos" label="Petrolíferos"/>
+    <category term="ASEA" label="Agencia de Seguridad, Energía y Ambiente"/>
+    <summary>DOF, edición matutina. SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES. Gas natural, Petrolíferos. ASEA.</summary>
+  </entry>
+  <entry>
+    <title>Convocatoria dirigida a las unidades de inspección interesadas en obtener la Aprobación para evaluar la conformidad de la Norma Oficial Mexicana NOM-021-ASEA- 2026, Prospecciones Sísmicas marinas para el Reconocimiento y Exploración Superficial.</title>
+    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5808807&amp;fecha=23/12/2026"/>
+    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5808807</id>
+    <updated>2026-12-23T07:00:00-06:00</updated>
+    <category term="general" label="Energía (general)"/>
+    <category term="ASEA" label="Agencia de Seguridad, Energía y Ambiente"/>
+    <summary>DOF, edición matutina. SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES. Energía (general). ASEA.</summary>
+  </entry>
+  <entry>
     <title>Nota Aclaratoria a las tarifas finales del Suministro Básico que deberá aplicar la Comisión Federal de Electricidad, en la modalidad de suministradora de Servicios Básicos a sus usuarios, a partir del 1 de noviembre de 2026.</title>
-    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5808387&amp;fecha=22/12/2026"/>
-    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5808387</id>
+    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5808668&amp;fecha=22/12/2026"/>
+    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5808668</id>
     <updated>2026-12-22T07:00:00-06:00</updated>
     <category term="electricidad" label="Electricidad"/>
     <category term="CFE" label="Comisión Federal de Electricidad"/>
@@ -20,8 +39,8 @@
   </entry>
   <entry>
     <title>Acuerdo por el que se determinan los días de suspensión de labores de las unidades administrativas del Centro Nacional de Control del Gas Natural para el año 2027.</title>
-    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5808376&amp;fecha=22/12/2026"/>
-    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5808376</id>
+    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5808657&amp;fecha=22/12/2026"/>
+    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5808657</id>
     <updated>2026-12-22T07:00:00-06:00</updated>
     <category term="gas-natural" label="Gas natural"/>
     <category term="CENAGAS" label="Centro Nacional de Control del Gas Natural"/>
@@ -29,16 +48,16 @@
   </entry>
   <entry>
     <title>Circular por la que se comunica a las dependencias y entidades de la Administración Pública Federal, a la Fiscalía General de la República, a las entidades federativas, a los municipios y a las demarcaciones territoriales de la Ciudad de México, que deberán abstenerse de aceptar propuestas o celebrar contratos con la empresa "Energía Solar y Proyectos de Ingeniería, S.A. de C.V." y la persona física que la representó, el ciudadano Marco Adrián Reyes Arroyo, incluso cuando este último pretenda representar a empresas diversas a la sancionada.</title>
-    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5808356&amp;fecha=22/12/2026"/>
-    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5808356</id>
+    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5808637&amp;fecha=22/12/2026"/>
+    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5808637</id>
     <updated>2026-12-22T07:00:00-06:00</updated>
     <category term="renovables" label="Renovables"/>
     <summary>DOF, edición matutina. SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO. Renovables.</summary>
   </entry>
   <entry>
     <title>Norma Oficial Mexicana NOM-025-ASEA-2026, Distribución de Petrolíferos para Aeronaves en Aeródromos.</title>
-    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5808349&amp;fecha=22/12/2026"/>
-    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5808349</id>
+    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5808630&amp;fecha=22/12/2026"/>
+    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5808630</id>
     <updated>2026-12-22T07:00:00-06:00</updated>
     <category term="petroliferos" label="Petrolíferos"/>
     <category term="ASEA" label="Agencia de Seguridad, Energía y Ambiente"/>
@@ -46,8 +65,8 @@
   </entry>
   <entry>
     <title>Acuerdo por el que se dan a conocer los estímulos fiscales a la gasolina y al diésel en los sectores pesquero y agropecuario para el mes de enero de 2027.</title>
-    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5808345&amp;fecha=22/12/2026"/>
-    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5808345</id>
+    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5808626&amp;fecha=22/12/2026"/>
+    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5808626</id>
     <updated>2026-12-22T07:00:00-06:00</updated>
     <category term="petroliferos" label="Petrolíferos"/>
     <summary>DOF, edición matutina. SECRETARIA DE HACIENDA Y CREDITO PUBLICO. Petrolíferos.</summary>
@@ -858,23 +877,5 @@
     <category term="hidrocarburos" label="Hidrocarburos"/>
     <category term="ASEA" label="Agencia de Seguridad, Energía y Ambiente"/>
     <summary>DOF, edición matutina. SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES. Hidrocarburos. ASEA.</summary>
-  </entry>
-  <entry>
-    <title>Acta de las Sesiones del mes de Mayo de 2026</title>
-    <link rel="alternate" href="https://www.gob.mx/cne/documentos/acta-de-las-sesiones-del-mes-de-mayo-de-2026"/>
-    <id>tag:beg-lag.github.io,2026:radar-energia/gobmx-cne-documentos-acta-de-las-sesiones-del-mes-de-mayo-de-2026</id>
-    <updated>2026-10-23T16:28:00-06:00</updated>
-    <category term="general" label="Energía (general)"/>
-    <category term="CNE" label="Comisión Nacional de Energía"/>
-    <summary>CNE en gob.mx. Documento. Energía (general). CNE.</summary>
-  </entry>
-  <entry>
-    <title>La ASEA entrega el Informe de Resultados del Análisis de Beneficio Ambiental Neto (ABAN) del Estado de Tamaulipas</title>
-    <link rel="alternate" href="https://www.gob.mx/asea/prensa/la-asea-entrega-el-informe-de-resultados-del-analisis-de-beneficio-ambiental-neto-aban-del-estado-de-tamaulipas"/>
-    <id>tag:beg-lag.github.io,2026:radar-energia/gobmx-asea-prensa-la-asea-entrega-el-informe-de-resultados-del-analisis-de-beneficio-ambiental-neto-aban-del-estado-de-tamaulipas</id>
-    <updated>2026-10-23T14:06:00-06:00</updated>
-    <category term="general" label="Energía (general)"/>
-    <category term="ASEA" label="Agencia de Seguridad, Energía y Ambiente"/>
-    <summary>ASEA en gob.mx. Comunicado. Energía (general). ASEA.</summary>
   </entry>
 </feed>

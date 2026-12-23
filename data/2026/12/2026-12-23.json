@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-23",
+  "dof": {
+    "source": "https://sidof.segob.gob.mx/dof/sidof/notas/23-12-2026",
+    "editions": [
+      "matutina"
+    ],
+    "notes_reviewed": 35,
+    "items": [
+      {
+        "id": "dof-5808807",
+        "dof_id": 5808807,
+        "edition": "matutina",
+        "issuer": "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES",
+        "title": "Convocatoria dirigida a las unidades de inspección interesadas en obtener la Aprobación para evaluar la conformidad de la Norma Oficial Mexicana NOM-021-ASEA- 2026, Prospecciones Sísmicas marinas para el Reconocimiento y Exploración Superficial.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808807&fecha=23/12/2026",
+        "subsectors": [
+          "general"
+        ],
+        "agencies": [
+          "ASEA"
+        ],
+        "matched": [
+          "ASEA"
+        ]
+      },
+      {
+        "id": "dof-5808808",
+        "dof_id": 5808808,
+        "edition": "matutina",
+        "issuer": "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES",
+        "title": "Convocatoria dirigida a las unidades de inspección interesadas en obtener la Aprobación para evaluar la conformidad de la Norma Oficial Mexicana NOM-022-ASEA- 2026, Instalaciones de Compresión de Gas Natural para la carga de Módulos de Almacenamiento Transportables y Estaciones de Servicio con fin Específico para Expendio al Público de Gas Natural Comprimido para vehículos automotores (cancela a la NOM-010-ASEA-2016, Gas Natural Comprimido (GNC). Requisitos mínimos de seguridad para Terminales de Carga y Terminales de Descarga de Módulos de almacenamiento transportables y Estaciones de Suministro de vehículos automotores).",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808808&fecha=23/12/2026",
+        "subsectors": [
+          "gas-natural",
+          "petroliferos"
+        ],
+        "agencies": [
+          "ASEA"
+        ],
+        "matched": [
+          "gas natural",
+          "estaciones de servicio",
+          "expendio al público",
+          "ASEA"
+        ]
+      }
+    ]
+  },
+  "authorities": [],
+  "markets": {
+    "fix": {
+      "value": 19.964,
+      "unit": "MXN/USD",
+      "source": "https://sidof.segob.gob.mx/dof/sidof/indicadores/23-12-2026"
+    },
+    "zonal_prices": [
+      {
+        "system": "SIN",
+        "zone": "MONTERREY",
+        "name": "Monterrey",
+        "avg": 414.16,
+        "min": 232.29,
+        "max": 560.85,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/MONTERREY/2026/12/23/2026/12/23/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "GUADALAJARA",
+        "name": "Guadalajara",
+        "avg": 704.36,
+        "min": 321.52,
+        "max": 1977.67,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/GUADALAJARA/2026/12/23/2026/12/23/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "PUEBLA",
+        "name": "Puebla",
+        "avg": 2184.92,
+        "min": 513.87,
+        "max": 4287.46,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/PUEBLA/2026/12/23/2026/12/23/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "MERIDA",
+        "name": "Mérida",
+        "avg": 2432.57,
+        "min": 784.85,
+        "max": 4195.11,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/MERIDA/2026/12/23/2026/12/23/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "HERMOSILLO",
+        "name": "Hermosillo",
+        "avg": 344.7,
+        "min": 7.36,
+        "max": 628.32,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/HERMOSILLO/2026/12/23/2026/12/23/JSON"
+      },
+      {
+        "system": "BCA",
+        "zone": "MEXICALI",
+        "name": "Mexicali",
+        "avg": 723.63,
+        "min": 391.75,
+        "max": 1417.05,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/BCA/MDA/MEXICALI/2026/12/23/2026/12/23/JSON"
+      }
+    ],
+    "fuel": {
+      "stations": 15929,
+      "unit": "MXN/l",
+      "source": "https://publicacionexterna.azurewebsites.net/publicaciones/prices",
+      "products": {
+        "regular": {
+          "median": 23.99,
+          "mean": 23.73,
+          "p10": 22.99,
+          "p90": 24.49,
+          "stations": 13794,
+          "excluded": 3
+        },
+        "premium": {
+          "median": 28.89,
+          "mean": 28.64,
+          "p10": 27.45,
+          "p90": 29.99,
+          "stations": 12991,
+          "excluded": 5
+        },
+        "diesel": {
+          "median": 27.0,
+          "mean": 26.98,
+          "p10": 26.84,
+          "p90": 27.41,
+          "stations": 10613,
+          "excluded": 9
+        }
+      }
+    },
+    "gas_lp": {
+      "title": "PRECIOS MÁXIMOS VIGENTES DEL 20 AL 26 DE DICIEMBRE DE 2026",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1121911/PRECIOS_MAXIMOS_VIGENTES_DEL_20_AL_26_DE_DICIEMBRE_DE_2026.pdf",
+      "page": "https://www.gob.mx/cne/documentos/precios-maximos-aplicables-de-gas-lp-399897",
+      "valid_from": "2026-12-20",
+      "valid_to": "2026-12-26"
+    }
+  }
+}

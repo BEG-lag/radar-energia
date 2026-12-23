@@ -4,17 +4,18 @@
   "dof": {
     "source": "https://sidof.segob.gob.mx/dof/sidof/notas/22-12-2026",
     "editions": [
-      "matutina"
+      "matutina",
+      "vespertina"
     ],
-    "notes_reviewed": 34,
+    "notes_reviewed": 35,
     "items": [
       {
-        "id": "dof-5808345",
-        "dof_id": 5808345,
+        "id": "dof-5808626",
+        "dof_id": 5808626,
         "edition": "matutina",
         "issuer": "SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
         "title": "Acuerdo por el que se dan a conocer los estímulos fiscales a la gasolina y al diésel en los sectores pesquero y agropecuario para el mes de enero de 2027.",
-        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808345&fecha=22/12/2026",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808626&fecha=22/12/2026",
         "subsectors": [
           "petroliferos"
         ],
@@ -26,12 +27,12 @@
         ]
       },
       {
-        "id": "dof-5808349",
-        "dof_id": 5808349,
+        "id": "dof-5808630",
+        "dof_id": 5808630,
         "edition": "matutina",
         "issuer": "SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES",
         "title": "Norma Oficial Mexicana NOM-025-ASEA-2026, Distribución de Petrolíferos para Aeronaves en Aeródromos.",
-        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808349&fecha=22/12/2026",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808630&fecha=22/12/2026",
         "subsectors": [
           "petroliferos"
         ],
@@ -44,12 +45,12 @@
         ]
       },
       {
-        "id": "dof-5808356",
-        "dof_id": 5808356,
+        "id": "dof-5808637",
+        "dof_id": 5808637,
         "edition": "matutina",
         "issuer": "SECRETARIA ANTICORRUPCION Y BUEN GOBIERNO",
         "title": "Circular por la que se comunica a las dependencias y entidades de la Administración Pública Federal, a la Fiscalía General de la República, a las entidades federativas, a los municipios y a las demarcaciones territoriales de la Ciudad de México, que deberán abstenerse de aceptar propuestas o celebrar contratos con la empresa \"Energía Solar y Proyectos de Ingeniería, S.A. de C.V.\" y la persona física que la representó, el ciudadano Marco Adrián Reyes Arroyo, incluso cuando este último pretenda representar a empresas diversas a la sancionada.",
-        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808356&fecha=22/12/2026",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808637&fecha=22/12/2026",
         "subsectors": [
           "renovables"
         ],
@@ -60,12 +61,12 @@
         ]
       },
       {
-        "id": "dof-5808376",
-        "dof_id": 5808376,
+        "id": "dof-5808657",
+        "dof_id": 5808657,
         "edition": "matutina",
         "issuer": "CENTRO NACIONAL DE CONTROL DEL GAS NATURAL",
         "title": "Acuerdo por el que se determinan los días de suspensión de labores de las unidades administrativas del Centro Nacional de Control del Gas Natural para el año 2027.",
-        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808376&fecha=22/12/2026",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808657&fecha=22/12/2026",
         "subsectors": [
           "gas-natural"
         ],
@@ -78,12 +79,12 @@
         ]
       },
       {
-        "id": "dof-5808387",
-        "dof_id": 5808387,
+        "id": "dof-5808668",
+        "dof_id": 5808668,
         "edition": "matutina",
         "issuer": "COMISION FEDERAL DE ELECTRICIDAD",
         "title": "Nota Aclaratoria a las tarifas finales del Suministro Básico que deberá aplicar la Comisión Federal de Electricidad, en la modalidad de suministradora de Servicios Básicos a sus usuarios, a partir del 1 de noviembre de 2026.",
-        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808387&fecha=22/12/2026",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5808668&fecha=22/12/2026",
         "subsectors": [
           "electricidad"
         ],

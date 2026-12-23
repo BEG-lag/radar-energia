@@ -5,10 +5,19 @@
   <link rel="self" type="application/atom+xml" href="https://beg-lag.github.io/radar-energia/feeds/general.xml"/>
   <link rel="alternate" type="text/html" href="https://beg-lag.github.io/radar-energia/"/>
   <id>https://beg-lag.github.io/radar-energia/feeds/general.xml</id>
-  <updated>2026-12-18T07:00:00-06:00</updated>
+  <updated>2026-12-23T07:00:00-06:00</updated>
   <author><name>Benjamín Esponda García · PIVOTEK</name><uri>https://pivotek.mx</uri></author>
   <generator uri="https://github.com/BEG-lag/radar-energia">radar-energia</generator>
   <rights>Información pública recopilada automáticamente. No constituye asesoría legal. Solo el DOF y las autoridades emisoras son fuente oficial.</rights>
+  <entry>
+    <title>Convocatoria dirigida a las unidades de inspección interesadas en obtener la Aprobación para evaluar la conformidad de la Norma Oficial Mexicana NOM-021-ASEA- 2026, Prospecciones Sísmicas marinas para el Reconocimiento y Exploración Superficial.</title>
+    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5808807&amp;fecha=23/12/2026"/>
+    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5808807</id>
+    <updated>2026-12-23T07:00:00-06:00</updated>
+    <category term="general" label="Energía (general)"/>
+    <category term="ASEA" label="Agencia de Seguridad, Energía y Ambiente"/>
+    <summary>DOF, edición matutina. SECRETARIA DE MEDIO AMBIENTE Y RECURSOS NATURALES. Energía (general). ASEA.</summary>
+  </entry>
   <entry>
     <title>Acuerdo por el que se dan a conocer los días inhábiles en la Comisión Nacional de Energía para el mes de diciembre de 2026 y el año 2027.</title>
     <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5808224&amp;fecha=18/12/2026"/>
