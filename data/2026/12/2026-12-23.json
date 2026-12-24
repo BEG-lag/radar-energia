@@ -48,7 +48,62 @@
       }
     ]
   },
-  "authorities": [],
+  "authorities": [
+    {
+      "id": "gobmx-cne-prensa-sener-cfe-cne-y-cenace-asignan-46-proyectos-mixtos-de-energia-renovable-con-una-inversion-de-13-800-millones-de-dolares-443925",
+      "agency": "CNE",
+      "section": "prensa",
+      "kind": "Comunicado",
+      "title": "SENER, CFE, CNE y CENACE asignan 46 proyectos mixtos de energía renovable con una inversión de 13,800 millones de dólares",
+      "url": "https://www.gob.mx/cne/prensa/sener-cfe-cne-y-cenace-asignan-46-proyectos-mixtos-de-energia-renovable-con-una-inversion-de-13-800-millones-de-dolares-443925",
+      "published": "2026-12-23T21:16:00-06:00",
+      "subsectors": [
+        "electricidad",
+        "renovables"
+      ],
+      "agencies": [
+        "CNE",
+        "SENER",
+        "CENACE",
+        "CFE"
+      ],
+      "matched": [
+        "CFE",
+        "CENACE",
+        "renovable*",
+        "energía",
+        "SENER",
+        "CNE"
+      ]
+    },
+    {
+      "id": "gobmx-sener-articulos-sener-cfe-cne-y-cenace-asignan-46-proyectos-mixtos-de-energia-renovable-con-una-inversion-de-13-800-millones-de-dolares",
+      "agency": "SENER",
+      "section": "articulos",
+      "kind": "Artículo",
+      "title": "SENER, CFE, CNE y CENACE asignan 46 proyectos mixtos de energía renovable con una inversión de 13,800 millones de dólares",
+      "url": "https://www.gob.mx/sener/es/articulos/sener-cfe-cne-y-cenace-asignan-46-proyectos-mixtos-de-energia-renovable-con-una-inversion-de-13-800-millones-de-dolares",
+      "published": "2026-12-23T19:56:00-06:00",
+      "subsectors": [
+        "electricidad",
+        "renovables"
+      ],
+      "agencies": [
+        "SENER",
+        "CNE",
+        "CENACE",
+        "CFE"
+      ],
+      "matched": [
+        "CFE",
+        "CENACE",
+        "renovable*",
+        "energía",
+        "SENER",
+        "CNE"
+      ]
+    }
+  ],
   "markets": {
     "fix": {
       "value": 19.964,
