@@ -55,7 +55,26 @@
       }
     ]
   },
-  "authorities": [],
+  "authorities": [
+    {
+      "id": "gobmx-asea-prensa-entran-en-vigor-las-convocatorias-para-la-aprobacion-de-terceros-para-evaluar-la-conformidad-de-la-nom-021-asea-2026-y-nom-022-asea-2026",
+      "agency": "ASEA",
+      "section": "prensa",
+      "kind": "Comunicado",
+      "title": "Entran en vigor las Convocatorias para la Aprobación de Terceros para evaluar la conformidad de la NOM-021-ASEA-2026 y NOM-022-ASEA-2026",
+      "url": "https://www.gob.mx/asea/prensa/entran-en-vigor-las-convocatorias-para-la-aprobacion-de-terceros-para-evaluar-la-conformidad-de-la-nom-021-asea-2026-y-nom-022-asea-2026",
+      "published": "2026-12-24T11:00:00-06:00",
+      "subsectors": [
+        "general"
+      ],
+      "agencies": [
+        "ASEA"
+      ],
+      "matched": [
+        "ASEA"
+      ]
+    }
+  ],
   "markets": {
     "fix": {
       "value": 19.9072,
