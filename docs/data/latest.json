@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "dof": null,
   "items_total": 198,
   "week": {
@@ -38,67 +38,67 @@
   },
   "zonal_prices": {
     "SIN:MONTERREY": {
-      "date": "2026-12-26",
-      "value": 274.39,
-      "previous_date": "2026-12-25",
-      "previous": 219.93,
-      "delta": 54.46
+      "date": "2026-12-27",
+      "value": 196.73,
+      "previous_date": "2026-12-26",
+      "previous": 274.39,
+      "delta": -77.66
     },
     "SIN:GUADALAJARA": {
-      "date": "2026-12-26",
-      "value": 296.3,
-      "previous_date": "2026-12-25",
-      "previous": 233.16,
-      "delta": 63.14
+      "date": "2026-12-27",
+      "value": 219.21,
+      "previous_date": "2026-12-26",
+      "previous": 296.3,
+      "delta": -77.09
     },
     "SIN:PUEBLA": {
-      "date": "2026-12-26",
-      "value": 303.88,
-      "previous_date": "2026-12-25",
-      "previous": 245.39,
-      "delta": 58.49
+      "date": "2026-12-27",
+      "value": 225.11,
+      "previous_date": "2026-12-26",
+      "previous": 303.88,
+      "delta": -78.77
     },
     "SIN:MERIDA": {
-      "date": "2026-12-26",
-      "value": 308.96,
-      "previous_date": "2026-12-25",
-      "previous": 247.39,
-      "delta": 61.57
+      "date": "2026-12-27",
+      "value": 224.09,
+      "previous_date": "2026-12-26",
+      "previous": 308.96,
+      "delta": -84.87
     },
     "SIN:HERMOSILLO": {
-      "date": "2026-12-26",
-      "value": 251.86,
-      "previous_date": "2026-12-25",
-      "previous": 200.62,
-      "delta": 51.24
+      "date": "2026-12-27",
+      "value": 181.54,
+      "previous_date": "2026-12-26",
+      "previous": 251.86,
+      "delta": -70.32
     },
     "BCA:MEXICALI": {
-      "date": "2026-12-26",
-      "value": 589.77,
-      "previous_date": "2026-12-25",
-      "previous": 721.67,
-      "delta": -131.9
+      "date": "2026-12-27",
+      "value": 620.88,
+      "previous_date": "2026-12-26",
+      "previous": 589.77,
+      "delta": 31.11
     }
   },
   "fuel_median": {
     "regular": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "value": 23.99,
-      "previous_date": "2026-12-25",
+      "previous_date": "2026-12-26",
       "previous": 23.99,
       "delta": 0.0
     },
     "premium": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "value": 28.89,
-      "previous_date": "2026-12-25",
+      "previous_date": "2026-12-26",
       "previous": 28.89,
       "delta": 0.0
     },
     "diesel": {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "value": 27.0,
-      "previous_date": "2026-12-25",
+      "previous_date": "2026-12-26",
       "previous": 27.0,
       "delta": 0.0
     }
