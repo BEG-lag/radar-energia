@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-28",
+  "dof": {
+    "source": "https://sidof.segob.gob.mx/dof/sidof/notas/28-12-2026",
+    "editions": [
+      "matutina"
+    ],
+    "notes_reviewed": 39,
+    "items": [
+      {
+        "id": "dof-5809036",
+        "dof_id": 5809036,
+        "edition": "matutina",
+        "issuer": "SECRETARIA DE ECONOMIA",
+        "title": "Actualización de las cuotas relativas a las inversiones en las obras y trabajos mineros, y para el valor de los productos minerales obtenidos.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809036&fecha=28/12/2026",
+        "subsectors": [
+          "mineria"
+        ],
+        "agencies": [],
+        "matched": [
+          "mineros"
+        ]
+      },
+      {
+        "id": "dof-5809058",
+        "dof_id": 5809058,
+        "edition": "matutina",
+        "issuer": "COMISION FEDERAL DE ELECTRICIDAD",
+        "title": "Tarifas Finales del Suministro Básico que debe aplicar la Comisión Federal de Electricidad, en la modalidad de suministradora de Servicios Básicos a sus usuarios, a partir del 1 de diciembre de 2026.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809058&fecha=28/12/2026",
+        "subsectors": [
+          "electricidad"
+        ],
+        "agencies": [
+          "CFE"
+        ],
+        "matched": [
+          "eléctric*",
+          "electricidad",
+          "suministro básico",
+          "Comisión Federal de Electricidad"
+        ]
+      }
+    ]
+  },
+  "authorities": [],
+  "markets": {
+    "fix": {
+      "value": 19.851,
+      "unit": "MXN/USD",
+      "source": "https://sidof.segob.gob.mx/dof/sidof/indicadores/28-12-2026"
+    },
+    "zonal_prices": [
+      {
+        "system": "SIN",
+        "zone": "MONTERREY",
+        "name": "Monterrey",
+        "avg": 355.71,
+        "min": 237.63,
+        "max": 603.79,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/MONTERREY/2026/12/28/2026/12/28/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "GUADALAJARA",
+        "name": "Guadalajara",
+        "avg": 386.77,
+        "min": 253.91,
+        "max": 668.31,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/GUADALAJARA/2026/12/28/2026/12/28/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "PUEBLA",
+        "name": "Puebla",
+        "avg": 395.14,
+        "min": 264.3,
+        "max": 679.97,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/PUEBLA/2026/12/28/2026/12/28/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "MERIDA",
+        "name": "Mérida",
+        "avg": 406.29,
+        "min": 270.65,
+        "max": 727.99,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/MERIDA/2026/12/28/2026/12/28/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "HERMOSILLO",
+        "name": "Hermosillo",
+        "avg": 307.2,
+        "min": 195.71,
+        "max": 543.8,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/HERMOSILLO/2026/12/28/2026/12/28/JSON"
+      },
+      {
+        "system": "BCA",
+        "zone": "MEXICALI",
+        "name": "Mexicali",
+        "avg": 626.02,
+        "min": 446.98,
+        "max": 1604.28,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/BCA/MDA/MEXICALI/2026/12/28/2026/12/28/JSON"
+      }
+    ],
+    "fuel": {
+      "stations": 15659,
+      "unit": "MXN/l",
+      "source": "https://publicacionexterna.azurewebsites.net/publicaciones/prices",
+      "products": {
+        "regular": {
+          "median": 23.99,
+          "mean": 23.74,
+          "p10": 22.99,
+          "p90": 24.49,
+          "stations": 13792,
+          "excluded": 3
+        },
+        "premium": {
+          "median": 28.89,
+          "mean": 28.65,
+          "p10": 27.47,
+          "p90": 29.99,
+          "stations": 12992,
+          "excluded": 4
+        },
+        "diesel": {
+          "median": 27.0,
+          "mean": 26.98,
+          "p10": 26.84,
+          "p90": 27.49,
+          "stations": 10611,
+          "excluded": 9
+        }
+      }
+    },
+    "gas_lp": {
+      "title": "PRECIOS MÁXIMOS VIGENTES DEL 27 DE DICIEMBRE DE 2026 AL 02 DE ENERO DE 2027",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1122688/PRECIOS_MAXIMOS_VIGENTES_DEL_27_DE_DICIEMBRE_DE_2026_AL_02_DE_ENERO_DE_2027.pdf",
+      "page": "https://www.gob.mx/cne/documentos/precios-maximos-aplicables-de-gas-lp-399897",
+      "valid_from": "2026-12-27",
+      "valid_to": "2027-01-02"
+    }
+  }
+}

@@ -1,104 +1,110 @@
 {
   "version": "1.0.0",
-  "date": "2026-12-27",
-  "dof": null,
-  "items_total": 198,
+  "date": "2026-12-28",
+  "dof": {
+    "editions": [
+      "matutina"
+    ],
+    "notes_reviewed": 39,
+    "energy_items": 2
+  },
+  "items_total": 200,
   "week": {
-    "start": "2026-12-21",
-    "end": "2026-12-27",
+    "start": "2026-12-28",
+    "end": "2027-01-03",
     "by_subsector": {
-      "electricidad": 3,
+      "electricidad": 1,
       "hidrocarburos": 0,
-      "gas-natural": 2,
-      "petroliferos": 6,
-      "renovables": 3,
-      "mineria": 0,
-      "general": 2
+      "gas-natural": 0,
+      "petroliferos": 0,
+      "renovables": 0,
+      "mineria": 1,
+      "general": 0
     }
   },
   "month": {
     "start": "2026-12-01",
     "end": "2026-12-31",
     "by_subsector": {
-      "electricidad": 11,
+      "electricidad": 12,
       "hidrocarburos": 6,
       "gas-natural": 6,
       "petroliferos": 22,
       "renovables": 6,
-      "mineria": 0,
+      "mineria": 1,
       "general": 11
     }
   },
   "fix": {
-    "date": "2026-12-24",
-    "value": 19.9072,
-    "previous_date": "2026-12-23",
-    "previous": 19.964,
-    "delta": -0.0568
+    "date": "2026-12-28",
+    "value": 19.851,
+    "previous_date": "2026-12-24",
+    "previous": 19.9072,
+    "delta": -0.0562
   },
   "zonal_prices": {
     "SIN:MONTERREY": {
-      "date": "2026-12-27",
-      "value": 196.73,
-      "previous_date": "2026-12-26",
-      "previous": 274.39,
-      "delta": -77.66
+      "date": "2026-12-28",
+      "value": 355.71,
+      "previous_date": "2026-12-27",
+      "previous": 196.73,
+      "delta": 158.98
     },
     "SIN:GUADALAJARA": {
-      "date": "2026-12-27",
-      "value": 219.21,
-      "previous_date": "2026-12-26",
-      "previous": 296.3,
-      "delta": -77.09
+      "date": "2026-12-28",
+      "value": 386.77,
+      "previous_date": "2026-12-27",
+      "previous": 219.21,
+      "delta": 167.56
     },
     "SIN:PUEBLA": {
-      "date": "2026-12-27",
-      "value": 225.11,
-      "previous_date": "2026-12-26",
-      "previous": 303.88,
-      "delta": -78.77
+      "date": "2026-12-28",
+      "value": 395.14,
+      "previous_date": "2026-12-27",
+      "previous": 225.11,
+      "delta": 170.03
     },
     "SIN:MERIDA": {
-      "date": "2026-12-27",
-      "value": 224.09,
-      "previous_date": "2026-12-26",
-      "previous": 308.96,
-      "delta": -84.87
+      "date": "2026-12-28",
+      "value": 406.29,
+      "previous_date": "2026-12-27",
+      "previous": 224.09,
+      "delta": 182.2
     },
     "SIN:HERMOSILLO": {
-      "date": "2026-12-27",
-      "value": 181.54,
-      "previous_date": "2026-12-26",
-      "previous": 251.86,
-      "delta": -70.32
+      "date": "2026-12-28",
+      "value": 307.2,
+      "previous_date": "2026-12-27",
+      "previous": 181.54,
+      "delta": 125.66
     },
     "BCA:MEXICALI": {
-      "date": "2026-12-27",
-      "value": 620.88,
-      "previous_date": "2026-12-26",
-      "previous": 589.77,
-      "delta": 31.11
+      "date": "2026-12-28",
+      "value": 626.02,
+      "previous_date": "2026-12-27",
+      "previous": 620.88,
+      "delta": 5.14
     }
   },
   "fuel_median": {
     "regular": {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "value": 23.99,
-      "previous_date": "2026-12-26",
+      "previous_date": "2026-12-27",
       "previous": 23.99,
       "delta": 0.0
     },
     "premium": {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "value": 28.89,
-      "previous_date": "2026-12-26",
+      "previous_date": "2026-12-27",
       "previous": 28.89,
       "delta": 0.0
     },
     "diesel": {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "value": 27.0,
-      "previous_date": "2026-12-26",
+      "previous_date": "2026-12-27",
       "previous": 27.0,
       "delta": 0.0
     }
