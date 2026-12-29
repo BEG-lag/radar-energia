@@ -4,9 +4,10 @@
   "dof": {
     "source": "https://sidof.segob.gob.mx/dof/sidof/notas/28-12-2026",
     "editions": [
-      "matutina"
+      "matutina",
+      "vespertina"
     ],
-    "notes_reviewed": 39,
+    "notes_reviewed": 66,
     "items": [
       {
         "id": "dof-5809036",
@@ -41,6 +42,21 @@
           "electricidad",
           "suministro básico",
           "Comisión Federal de Electricidad"
+        ]
+      },
+      {
+        "id": "dof-5809123",
+        "dof_id": 5809123,
+        "edition": "vespertina",
+        "issuer": "PRESIDENCIA DE LA REPUBLICA",
+        "title": "Decreto por el que se modifica el diverso de estímulos fiscales región fronteriza norte, el Decreto de estímulos fiscales región fronteriza sur, el Decreto por el que se establecen estímulos fiscales en materia del impuesto especial sobre producción y servicios aplicables a los combustibles que se indican, el Decreto por el que se establecen estímulos fiscales complementarios a los combustibles automotrices y el Decreto por el que se establecen estímulos fiscales a la enajenación de los combustibles que se mencionan en la frontera sur de los Estados Unidos Mexicanos.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809123&fecha=28/12/2026",
+        "subsectors": [
+          "petroliferos"
+        ],
+        "agencies": [],
+        "matched": [
+          "combustible*"
         ]
       }
     ]

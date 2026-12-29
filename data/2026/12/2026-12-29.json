@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-29",
+  "dof": {
+    "source": "https://sidof.segob.gob.mx/dof/sidof/notas/29-12-2026",
+    "editions": [
+      "matutina"
+    ],
+    "notes_reviewed": 27,
+    "items": [
+      {
+        "id": "dof-5809157",
+        "dof_id": 5809157,
+        "edition": "matutina",
+        "issuer": "SECRETARIA DE ENERGIA",
+        "title": "Acuerdo por el que se modifican diversos artículos transitorios de la Norma Oficial Mexicana NOM-001-CRE/SCFI-2019, Sistemas de medición de energía eléctrica-Medidores y transformadores de medida-Especificaciones metrológicas, métodos de prueba y procedimiento para la evaluación de la conformidad.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809157&fecha=29/12/2026",
+        "subsectors": [
+          "electricidad"
+        ],
+        "agencies": [
+          "SENER"
+        ],
+        "matched": [
+          "eléctric*",
+          "energía"
+        ]
+      },
+      {
+        "id": "dof-5809160",
+        "dof_id": 5809160,
+        "edition": "matutina",
+        "issuer": "SECRETARIA DE ECONOMIA",
+        "title": "Acuerdo por el que se modifica el diverso por el que se dan a conocer los formatos que deberán utilizarse para realizar trámites ante la Secretaría de Economía, el Centro Nacional de Metrología, el Servicio Geológico Mexicano, el Fideicomiso de Fomento Minero y la Procuraduría Federal del Consumidor.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5809160&fecha=29/12/2026",
+        "subsectors": [
+          "mineria"
+        ],
+        "agencies": [],
+        "matched": [
+          "minero",
+          "Servicio Geológico Mexicano"
+        ]
+      }
+    ]
+  },
+  "authorities": [],
+  "markets": {
+    "fix": {
+      "value": 19.9152,
+      "unit": "MXN/USD",
+      "source": "https://sidof.segob.gob.mx/dof/sidof/indicadores/29-12-2026"
+    },
+    "zonal_prices": [
+      {
+        "system": "SIN",
+        "zone": "MONTERREY",
+        "name": "Monterrey",
+        "avg": 365.93,
+        "min": 313.11,
+        "max": 513.45,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/MONTERREY/2026/12/29/2026/12/29/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "GUADALAJARA",
+        "name": "Guadalajara",
+        "avg": 407.33,
+        "min": 348.02,
+        "max": 581.43,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/GUADALAJARA/2026/12/29/2026/12/29/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "PUEBLA",
+        "name": "Puebla",
+        "avg": 415.52,
+        "min": 362.96,
+        "max": 592.39,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/PUEBLA/2026/12/29/2026/12/29/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "MERIDA",
+        "name": "Mérida",
+        "avg": 421.35,
+        "min": 348.72,
+        "max": 632.28,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/MERIDA/2026/12/29/2026/12/29/JSON"
+      },
+      {
+        "system": "SIN",
+        "zone": "HERMOSILLO",
+        "name": "Hermosillo",
+        "avg": 317.89,
+        "min": 234.09,
+        "max": 484.18,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/SIN/MDA/HERMOSILLO/2026/12/29/2026/12/29/JSON"
+      },
+      {
+        "system": "BCA",
+        "zone": "MEXICALI",
+        "name": "Mexicali",
+        "avg": 502.61,
+        "min": 364.18,
+        "max": 857.57,
+        "hours": 24,
+        "source": "https://ws01.cenace.gob.mx:8082/SWPEND/SIM/BCA/MDA/MEXICALI/2026/12/29/2026/12/29/JSON"
+      }
+    ],
+    "fuel": {
+      "stations": 15821,
+      "unit": "MXN/l",
+      "source": "https://publicacionexterna.azurewebsites.net/publicaciones/prices",
+      "products": {
+        "regular": {
+          "median": 23.99,
+          "mean": 23.74,
+          "p10": 22.99,
+          "p90": 24.49,
+          "stations": 13793,
+          "excluded": 3
+        },
+        "premium": {
+          "median": 28.89,
+          "mean": 28.65,
+          "p10": 27.47,
+          "p90": 29.99,
+          "stations": 12997,
+          "excluded": 4
+        },
+        "diesel": {
+          "median": 27.0,
+          "mean": 26.99,
+          "p10": 26.85,
+          "p90": 27.49,
+          "stations": 10612,
+          "excluded": 9
+        }
+      }
+    },
+    "gas_lp": {
+      "title": "PRECIOS MÁXIMOS VIGENTES DEL 27 DE DICIEMBRE DE 2026 AL 02 DE ENERO DE 2027",
+      "url": "https://www.gob.mx/cms/uploads/attachment/file/1122688/PRECIOS_MAXIMOS_VIGENTES_DEL_27_DE_DICIEMBRE_DE_2026_AL_02_DE_ENERO_DE_2027.pdf",
+      "page": "https://www.gob.mx/cne/documentos/precios-maximos-aplicables-de-gas-lp-399897",
+      "valid_from": "2026-12-27",
+      "valid_to": "2027-01-02"
+    }
+  }
+}
