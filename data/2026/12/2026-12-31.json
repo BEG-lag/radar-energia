@@ -4,9 +4,10 @@
   "dof": {
     "source": "https://sidof.segob.gob.mx/dof/sidof/notas/31-12-2026",
     "editions": [
-      "matutina"
+      "matutina",
+      "vespertina"
     ],
-    "notes_reviewed": 29,
+    "notes_reviewed": 40,
     "items": [
       {
         "id": "dof-5809986",
@@ -51,6 +52,28 @@
         "agencies": [],
         "matched": [
           "gasolina*"
+        ]
+      },
+      {
+        "id": "dof-5810084",
+        "dof_id": 5810084,
+        "edition": "vespertina",
+        "issuer": "SECRETARIA DE ENERGIA",
+        "title": "Acuerdo de la Comisión Nacional de Energía por el que se expiden las disposiciones administrativas de carácter general que regulan las condiciones, requisitos y obligaciones de operación para la recepción de los medios de pago digitales y electrónicos en la actividad de expendio al público de gasolinas y diésel.",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5810084&fecha=31/12/2026",
+        "subsectors": [
+          "petroliferos"
+        ],
+        "agencies": [
+          "CNE"
+        ],
+        "matched": [
+          "gasolina*",
+          "diésel",
+          "diesel",
+          "expendio al público",
+          "energía",
+          "Comisión Nacional de Energía"
         ]
       }
     ]

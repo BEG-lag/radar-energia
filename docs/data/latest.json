@@ -3,12 +3,13 @@
   "date": "2026-12-31",
   "dof": {
     "editions": [
-      "matutina"
+      "matutina",
+      "vespertina"
     ],
-    "notes_reviewed": 29,
-    "energy_items": 3
+    "notes_reviewed": 40,
+    "energy_items": 4
   },
-  "items_total": 209,
+  "items_total": 210,
   "week": {
     "start": "2026-12-28",
     "end": "2027-01-03",
@@ -16,7 +17,7 @@
       "electricidad": 3,
       "hidrocarburos": 0,
       "gas-natural": 0,
-      "petroliferos": 5,
+      "petroliferos": 6,
       "renovables": 0,
       "mineria": 2,
       "general": 1
@@ -29,7 +30,7 @@
       "electricidad": 14,
       "hidrocarburos": 6,
       "gas-natural": 6,
-      "petroliferos": 27,
+      "petroliferos": 28,
       "renovables": 6,
       "mineria": 2,
       "general": 12
