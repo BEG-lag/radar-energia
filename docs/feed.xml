@@ -5,10 +5,43 @@
   <link rel="self" type="application/atom+xml" href="https://beg-lag.github.io/radar-energia/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://beg-lag.github.io/radar-energia/"/>
   <id>https://beg-lag.github.io/radar-energia/feed.xml</id>
-  <updated>2026-12-30T07:00:00-06:00</updated>
+  <updated>2026-12-31T07:00:00-06:00</updated>
   <author><name>Benjamín Esponda García · PIVOTEK</name><uri>https://pivotek.mx</uri></author>
   <generator uri="https://github.com/BEG-lag/radar-energia">radar-energia</generator>
   <rights>Información pública recopilada automáticamente. No constituye asesoría legal. Solo el DOF y las autoridades emisoras son fuente oficial.</rights>
+  <entry>
+    <title>Acuerdo por el cual se dan a conocer los montos de los estímulos fiscales aplicables a la enajenación de gasolinas en la región fronteriza con Guatemala, correspondientes al periodo que se especifica.</title>
+    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5809988&amp;fecha=31/12/2026"/>
+    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5809988</id>
+    <updated>2026-12-31T07:00:00-06:00</updated>
+    <category term="petroliferos" label="Petrolíferos"/>
+    <summary>DOF, edición matutina. SECRETARIA DE HACIENDA Y CREDITO PUBLICO. Petrolíferos.</summary>
+  </entry>
+  <entry>
+    <title>Acuerdo por el cual se dan a conocer los montos de los estímulos fiscales aplicables a la enajenación de gasolinas en la región fronteriza con los Estados Unidos de América, correspondientes al periodo que se especifica.</title>
+    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5809987&amp;fecha=31/12/2026"/>
+    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5809987</id>
+    <updated>2026-12-31T07:00:00-06:00</updated>
+    <category term="petroliferos" label="Petrolíferos"/>
+    <summary>DOF, edición matutina. SECRETARIA DE HACIENDA Y CREDITO PUBLICO. Petrolíferos.</summary>
+  </entry>
+  <entry>
+    <title>Acuerdo por el que se dan a conocer los porcentajes, los montos del estímulo fiscal y las cuotas disminuidas del impuesto especial sobre producción y servicios, así como las cantidades por litro aplicables a los combustibles que se indican, correspondientes al periodo que se especifica.</title>
+    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5809986&amp;fecha=31/12/2026"/>
+    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5809986</id>
+    <updated>2026-12-31T07:00:00-06:00</updated>
+    <category term="petroliferos" label="Petrolíferos"/>
+    <summary>DOF, edición matutina. SECRETARIA DE HACIENDA Y CREDITO PUBLICO. Petrolíferos.</summary>
+  </entry>
+  <entry>
+    <title>Programas anuales de adquisiciones, arrendamientos y servicios</title>
+    <link rel="alternate" href="https://www.gob.mx/asea/documentos/programas-anuales-de-adquisiciones-arrendamientos-y-servicios"/>
+    <id>tag:beg-lag.github.io,2026:radar-energia/gobmx-asea-documentos-programas-anuales-de-adquisiciones-arrendamientos-y-servicios</id>
+    <updated>2026-12-30T17:05:00-06:00</updated>
+    <category term="general" label="Energía (general)"/>
+    <category term="ASEA" label="Agencia de Seguridad, Energía y Ambiente"/>
+    <summary>ASEA en gob.mx. Documento. Energía (general). ASEA.</summary>
+  </entry>
   <entry>
     <title>Aviso de consulta pública del Proyecto de Norma Oficial Mexicana PROY-NOM-269-SE-2026, Instrumentos de medición-Sistema para medición y despacho de gasolina y otros combustibles líquidos con un gasto volumétrico máximo de 250 L/min-Especificaciones, métodos de prueba, inspección y verificación (cancela al PROY-NOM-005-SE-2020 y cancela a la NOM-005-SCFI- 2017).</title>
     <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5809930&amp;fecha=30/12/2026"/>
@@ -842,40 +875,5 @@
     <updated>2026-11-06T07:00:00-06:00</updated>
     <category term="petroliferos" label="Petrolíferos"/>
     <summary>DOF, edición vespertina. SECRETARIA DE HACIENDA Y CREDITO PUBLICO. Petrolíferos.</summary>
-  </entry>
-  <entry>
-    <title>Acuerdo por el cual se dan a conocer los montos de los estímulos fiscales aplicables a la enajenación de gasolinas en la región fronteriza con los Estados Unidos de América, correspondientes al periodo que se especifica.</title>
-    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5803258&amp;fecha=06/11/2026"/>
-    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5803258</id>
-    <updated>2026-11-06T07:00:00-06:00</updated>
-    <category term="petroliferos" label="Petrolíferos"/>
-    <summary>DOF, edición vespertina. SECRETARIA DE HACIENDA Y CREDITO PUBLICO. Petrolíferos.</summary>
-  </entry>
-  <entry>
-    <title>Acuerdo por el que se dan a conocer los porcentajes, los montos del estímulo fiscal y las cuotas disminuidas del impuesto especial sobre producción y servicios, así como las cantidades por litro aplicables a los combustibles que se indican, correspondientes al periodo que se especifica.</title>
-    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5803257&amp;fecha=06/11/2026"/>
-    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5803257</id>
-    <updated>2026-11-06T07:00:00-06:00</updated>
-    <category term="petroliferos" label="Petrolíferos"/>
-    <summary>DOF, edición vespertina. SECRETARIA DE HACIENDA Y CREDITO PUBLICO. Petrolíferos.</summary>
-  </entry>
-  <entry>
-    <title>Acuerdo de la Comisión Nacional de Energía por el que se expiden las Disposiciones Administrativas de Carácter General que regulan la actividad de comercialización de gas natural, petrolíferos, gas licuado de petróleo y petroquímicos.</title>
-    <link rel="alternate" href="https://dof.gob.mx/nota_detalle.php?codigo=5803022&amp;fecha=05/11/2026"/>
-    <id>tag:beg-lag.github.io,2026:radar-energia/dof-5803022</id>
-    <updated>2026-11-05T07:00:00-06:00</updated>
-    <category term="gas-natural" label="Gas natural"/>
-    <category term="petroliferos" label="Petrolíferos"/>
-    <category term="CNE" label="Comisión Nacional de Energía"/>
-    <summary>DOF, edición matutina. SECRETARIA DE ENERGIA. Gas natural, Petrolíferos. CNE.</summary>
-  </entry>
-  <entry>
-    <title>La generación distribuida en México supera los 5.6 GW de capacidad instalada al cierre del primer semestre de 2026</title>
-    <link rel="alternate" href="https://www.gob.mx/cne/prensa/la-generacion-distribuida-en-mexico-supera-los-5-6-gw-de-capacidad-instalada-al-cierre-del-primer-semestre-de-2026"/>
-    <id>tag:beg-lag.github.io,2026:radar-energia/gobmx-cne-prensa-la-generacion-distribuida-en-mexico-supera-los-5-6-gw-de-capacidad-instalada-al-cierre-del-primer-semestre-de-2026</id>
-    <updated>2026-11-04T13:04:00-06:00</updated>
-    <category term="electricidad" label="Electricidad"/>
-    <category term="CNE" label="Comisión Nacional de Energía"/>
-    <summary>CNE en gob.mx. Comunicado. Electricidad. CNE.</summary>
   </entry>
 </feed>
